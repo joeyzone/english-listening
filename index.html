@@ -32,7 +32,9 @@ body{
   border-right:1px solid var(--line); padding:34px 22px 28px;
   position:sticky; top:0; height:100vh; overflow-y:auto; align-self:start;
   background:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,0) 46%);
+  display:flex; flex-direction:column;
 }
+.rail > *{flex:0 0 auto}
 .brand{display:flex;align-items:flex-start;gap:12px}
 .mark{
   width:34px;height:34px;border-radius:9px;background:var(--ink);color:var(--paper);
@@ -41,7 +43,10 @@ body{
 }
 .brand h1{font-size:15px;font-weight:650;letter-spacing:.02em;line-height:1.35}
 .brand h1 span{display:block;font-size:11.5px;font-weight:500;color:var(--ink-3);letter-spacing:.09em;text-transform:uppercase;margin-top:3px}
-.eps{display:flex;flex-direction:column;gap:3px;margin-top:30px}
+.series{margin-top:26px}
+.series button{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;padding:5px 6px;line-height:1.2;white-space:nowrap}
+.series button small{font-size:9.5px;letter-spacing:.02em;opacity:.72}
+.eps{display:flex;flex-direction:column;gap:3px;margin-top:14px}
 .ep{
   display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:11px;
   width:100%;text-align:left;padding:11px 12px;border-radius:11px;border:1px solid transparent;
@@ -56,7 +61,22 @@ body{
 .ep-title{display:block;font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ep-sub{display:block;font-size:10.5px;color:var(--ink-3);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.01em}
 .ep-dur{font-family:var(--mono);font-size:10.5px;color:var(--ink-3)}
-.rail-foot{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:11px;color:var(--ink-3);line-height:1.7}
+.rail-foot{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:11px;color:var(--ink-3);line-height:1.7}
+.nb-open{
+  margin-top:14px;display:flex;align-items:center;gap:8px;width:100%;
+  padding:9px 12px;border-radius:11px;border:1px solid var(--line);
+  background:rgba(255,255,255,.55);color:var(--ink-2);font-family:inherit;font-size:12.5px;font-weight:600;
+  cursor:pointer;transition:background .16s,border-color .16s;
+}
+.rail > .nb-open{margin-top:auto}
+.nb-open:hover{background:var(--card);border-color:#C9C0AC;color:var(--ink)}
+.nb-open svg{flex:0 0 auto}
+.nb-badge{
+  margin-left:auto;min-width:20px;height:20px;padding:0 6px;border-radius:99px;
+  background:var(--b-wash);color:var(--b);font-family:var(--mono);font-size:10.5px;
+  display:grid;place-items:center;
+}
+.nb-badge.zero{background:var(--paper-2);color:var(--ink-3)}
 
 /* ---------- stage ---------- */
 .stage{padding:44px 54px 110px;max-width:940px}
@@ -129,27 +149,93 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
   background:linear-gradient(180deg,transparent 60%, rgba(180,85,47,.22) 60%);
   color:inherit;border-radius:2px;padding:0 1px;
 }
+.w{cursor:pointer;border-radius:3px;transition:background .15s ease;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.w:hover{background:rgba(180,85,47,.16)}
+.w[data-nb="1"]{background:var(--b-wash);box-shadow:inset 0 -1px 0 rgba(44,92,81,.4)}
+.w[data-nb="1"]:hover{background:#CDE0D9}
 .zh{font-size:12.5px;color:var(--ink-3);margin-top:7px;line-height:1.6}
 .hide-en .en{filter:blur(7px);transition:filter .2s}
 .hide-en .line:hover .en,.hide-en .line.on .en{filter:none}
 .hide-zh .zh{display:none}
 
-.legend{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);font-size:11px;color:var(--ink-3);line-height:1.9}
+.legend{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);font-size:11px;color:var(--ink-3);line-height:1.9}
+.legend summary{cursor:pointer;user-select:none;list-style:none;display:flex;align-items:center;gap:8px}
+.legend summary::-webkit-details-marker{display:none}
+.legend summary::before{content:"";width:6px;height:6px;border-right:1.5px solid var(--ink-3);border-bottom:1.5px solid var(--ink-3);transform:rotate(-45deg);transition:transform .15s;margin-left:2px;flex:0 0 auto}
+.legend[open] summary::before{transform:rotate(45deg)}
+.legend[open] summary{margin-bottom:8px}
+.legend-body{padding-left:14px}
 .legend b{color:var(--ink-2);font-weight:600}
 .lg{display:inline-block;width:9px;height:9px;border-radius:2px;vertical-align:-1px;margin-right:4px}
 
+/* ---------- overlays: word card + notebook ---------- */
+.backdrop{position:fixed;inset:0;background:rgba(26,25,23,.30);opacity:0;pointer-events:none;transition:opacity .2s;z-index:30}
+.backdrop.show{opacity:1;pointer-events:auto}
+.wpop{
+  position:fixed;left:50%;bottom:22px;transform:translate(-50%,14px);width:min(560px,calc(100% - 28px));
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px 16px;z-index:31;
+  box-shadow:0 24px 60px -24px rgba(26,25,23,.55);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;
+}
+.wpop.show{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+.wp-top{display:flex;align-items:flex-start;gap:10px}
+.wp-word{font-family:var(--serif);font-size:28px;line-height:1.1}
+.wp-src{font-size:11px;color:var(--ink-3);margin-top:6px;letter-spacing:.02em}
+.wp-x{margin-left:auto;flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:0;background:transparent;color:var(--ink-3);cursor:pointer;display:grid;place-items:center}
+.wp-x:hover{background:var(--paper-2);color:var(--ink)}
+.wp-ex{font-family:var(--serif);font-size:16.5px;line-height:1.5;margin-top:12px;color:var(--ink-2)}
+.wp-ex b{color:var(--ink);font-weight:600;background:linear-gradient(180deg,transparent 60%, rgba(180,85,47,.25) 60%);border-radius:2px;padding:0 1px}
+.wp-zh{font-size:12.5px;color:var(--ink-3);margin-top:6px;line-height:1.6}
+.wp-btns{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;align-items:center}
+.wp-btns .tbtn{display:inline-flex;align-items:center;gap:5px;text-decoration:none}
+.tbtn.primary{background:var(--b);border-color:var(--b);color:#fff}
+.tbtn.primary:hover{background:#234C42;border-color:#234C42;color:#fff}
+.wp-dict{font-size:11.5px;color:var(--ink-3);text-decoration:underline;text-underline-offset:3px;margin-left:auto}
+.wp-dict:hover{color:var(--ink)}
+
+.nb{
+  position:fixed;top:0;right:0;height:100vh;width:min(400px,100%);background:var(--card);border-left:1px solid var(--line);
+  z-index:32;transform:translateX(100%);transition:transform .24s ease;display:flex;flex-direction:column;
+  box-shadow:-20px 0 50px -30px rgba(26,25,23,.45);
+}
+.nb.show{transform:none}
+.nb-head{display:flex;align-items:center;gap:10px;padding:18px 20px 14px;border-bottom:1px solid var(--line)}
+.nb-head h3{font-family:var(--serif);font-size:20px;font-weight:600}
+.nb-head .nb-badge{margin-left:0}
+.nb-x{margin-left:auto;width:32px;height:32px;border-radius:50%;border:0;background:transparent;color:var(--ink-3);cursor:pointer;display:grid;place-items:center}
+.nb-x:hover{background:var(--paper-2);color:var(--ink)}
+.nb-list{flex:1;overflow-y:auto;padding:4px 20px 20px}
+.nb-empty{padding:46px 10px;text-align:center;color:var(--ink-3);font-size:13px;line-height:1.9}
+.nb-group{margin-top:16px}
+.nb-src{font-size:11px;color:var(--ink-3);letter-spacing:.04em;margin-bottom:6px}
+.nb-item{padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.55)}
+.nb-item + .nb-item{margin-top:6px}
+.nb-row{display:flex;align-items:center;gap:4px}
+.nb-word{font-family:var(--serif);font-size:19px;line-height:1.2}
+.nb-ic{width:28px;height:28px;border-radius:50%;border:0;background:transparent;color:var(--ink-3);cursor:pointer;display:grid;place-items:center;margin-left:4px}
+.nb-ic:hover{background:var(--paper-2);color:var(--ink)}
+.nb-ic.del{margin-left:auto}
+.nb-ic.del:hover{background:var(--a-wash);color:var(--a)}
+.nb-ex{font-family:var(--serif);font-size:14px;line-height:1.45;color:var(--ink-2);margin-top:6px}
+.nb-ex b{color:var(--ink);font-weight:600}
+.nb-zh{font-size:11.5px;color:var(--ink-3);margin-top:4px;line-height:1.5}
+.nb-foot{display:flex;gap:8px;padding:14px 20px;border-top:1px solid var(--line)}
+.nb-foot .tbtn{flex:1;text-align:center}
+
 @media (max-width:900px){
-  .app{
-    --scene-bar-height:103px;
-    grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;
-  }
+  :root{--scene-bar-height:136px}
+  .app{display:block}
   .rail{
-    z-index:21;height:var(--scene-bar-height);min-width:0;overflow:visible;
+    z-index:21;height:auto;min-width:0;overflow:visible;
     border-right:0;border-bottom:1px solid var(--line);
     padding:8px 12px;background:var(--paper);
+    display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;gap:6px;align-items:center;
   }
-  .brand,.rail-foot,.ep-num,.ep-sub,.ep-dur{display:none}
-  .eps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:40px;gap:6px;margin-top:0}
+  .brand,.rail-foot,.ep-num,.ep-sub,.ep-dur,.series small{display:none}
+  .series{grid-column:1;grid-row:1;justify-self:start;margin:0}
+  .series button{padding:4px 10px}
+  .rail > .nb-open{grid-column:2;grid-row:1;margin:0;width:auto;padding:4px 10px;font-size:11.5px;gap:6px}
+  .nb-badge{min-width:18px;height:18px;font-size:10px;padding:0 5px}
+  .eps{grid-column:1 / -1;grid-row:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:40px;gap:6px;margin-top:0}
   .ep{
     grid-template-columns:minmax(0,1fr);min-width:0;padding:3px 5px;text-align:center;
     background:rgba(255,255,255,.42);border-color:var(--line);
@@ -160,6 +246,9 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
   .stage h2{font-size:30px}
   .player{top:var(--scene-bar-height);margin:22px -10px 0}
   .en{font-size:18px}
+  .wpop{left:0;bottom:0;width:100%;transform:translateY(14px);border-radius:18px 18px 0 0;border-bottom:0;padding:18px 18px calc(18px + env(safe-area-inset-bottom))}
+  .wpop.show{transform:none}
+  .nb{width:100%}
 }
 </style>
 </head>
@@ -169,14 +258,19 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
   <aside class="rail">
     <div class="brand">
       <div class="mark">听</div>
-      <h1>英语听力包<span>日常口语</span></h1>
+      <h1>英语听力包<span>日常口语 · 逐句精听</span></h1>
     </div>
+    <div class="seg series" id="series" aria-label="系列"></div>
     <nav class="eps" id="eps" aria-label="练习场景"></nav>
     <div class="rail-foot" id="eps-total"></div>
+    <button class="nb-open" id="nb-open" title="生词本">
+      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      生词本<span class="nb-badge zero" id="nb-count">0</span>
+    </button>
   </aside>
 
   <main class="stage">
-    <div class="crumb">Listening · 逐句精听</div>
+    <div class="crumb" id="crumb"></div>
     <h2 id="ep-title"></h2>
     <div class="en-title" id="ep-en"></div>
     <div class="chips">
@@ -208,21 +302,59 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
             <button data-r="1.2">1.2×</button>
           </div>
         </div>
-        <div class="hint"><kbd>空格</kbd> 播放/暂停 &nbsp; <kbd>←</kbd><kbd>→</kbd> 上一句/下一句 &nbsp; 点句子单句播放 &nbsp; 「跟读」= 听一句，叮一声后你跟着说</div>
+        <div class="hint"><kbd>空格</kbd> 播放/暂停 &nbsp; <kbd>←</kbd><kbd>→</kbd> 上一句/下一句 &nbsp; 点句子单句播放 &nbsp; 点单词 → 生词本 &nbsp; 「跟读」= 听一句，叮一声后你跟着说</div>
       </div>
     </div>
 
     <ol class="lines" id="lines"></ol>
 
-    <div class="legend">
-      <b>怎么用</b><br>
-      <span class="lg" style="background:var(--a-wash);border:1px solid #E0B9A5"></span>橙色 = 店员/客服 &nbsp;
-      <span class="lg" style="background:var(--b-wash);border:1px solid #B9D3CA"></span>绿色 = 你 &nbsp;
-      <span style="text-decoration:underline;text-decoration-color:#D9A98F;text-underline-offset:3px">下划线</span> = 语块（要整块记住）<br>
-      先盲听 → 再对字幕 → 点单句跟读 → 最后用「隐藏英文」做听写。
-    </div>
+    <details class="legend" open>
+      <summary><b>怎么用</b><span style="font-size:10.5px;letter-spacing:.02em">（点标题收起）</span></summary>
+      <div class="legend-body">
+        <span class="lg" style="background:var(--a-wash);border:1px solid #E0B9A5"></span>橙色 = <span id="lg-a"></span> &nbsp;
+        <span class="lg" style="background:var(--b-wash);border:1px solid #B9D3CA"></span>绿色 = <span id="lg-b"></span> &nbsp;
+        <span style="text-decoration:underline;text-decoration-color:#D9A98F;text-underline-offset:3px">下划线</span> = 语块（要整块记住） &nbsp;
+        <span class="lg" style="background:var(--b-wash);border:1px solid #B9D3CA"></span><span style="background:var(--b-wash);border-radius:3px;padding:0 3px">绿色底</span> = 已收进生词本<br>
+        先盲听 → 再对字幕 → 点单句跟读 → 最后用「隐藏英文」做听写。<br>
+        <b>生词</b>：点句子里的任意单词 → 看例句和中文 → 「加入生词本」。左侧（手机上在右上角）随时翻开复习、朗读、复制。
+      </div>
+    </details>
   </main>
 </div>
+
+<div class="backdrop" id="backdrop"></div>
+
+<div class="wpop" id="word-pop" role="dialog" aria-label="单词">
+  <div class="wp-top">
+    <div>
+      <div class="wp-word" id="wp-word"></div>
+      <div class="wp-src" id="wp-src"></div>
+    </div>
+    <button class="wp-x" id="wp-close" aria-label="关闭">✕</button>
+  </div>
+  <p class="wp-ex" id="wp-ex"></p>
+  <p class="wp-zh" id="wp-zh"></p>
+  <div class="wp-btns">
+    <button class="tbtn" id="wp-say" title="用浏览器自带语音朗读">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>朗读
+    </button>
+    <button class="tbtn primary" id="wp-add">＋ 加入生词本</button>
+    <a class="wp-dict" id="wp-dict" href="#" target="_blank" rel="noopener">有道词典 ↗</a>
+  </div>
+</div>
+
+<aside class="nb" id="nb" aria-label="生词本">
+  <div class="nb-head">
+    <h3>生词本</h3>
+    <span class="nb-badge zero" id="nb-count2">0</span>
+    <button class="nb-x" id="nb-close" aria-label="关闭">✕</button>
+  </div>
+  <div class="nb-list" id="nb-list"></div>
+  <div class="nb-foot">
+    <button class="tbtn" id="nb-copy">复制全部</button>
+    <button class="tbtn" id="nb-clear">清空</button>
+  </div>
+</aside>
 
 <script src="data.js"></script>
 <script>
@@ -232,17 +364,20 @@ const $$ = (s, r=document) => [...r.querySelectorAll(s)];
 
 const ICON = {
   play:  '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',
-  pause: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>'
+  pause: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>',
+  say:   '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>',
+  x:     '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>'
 };
 
-const state = { ep:0, mode:'d', rate:1, loop:false, autoNext:true,
-                active:-1, range:null, hideEn:false, showZh:true };
+const state = { ep:0, series:1, mode:'d', rate:1, loop:false, autoNext:true,
+                active:-1, range:null, hideEn:false, showZh:true, word:null };
 
 const audio = new Audio();
 audio.preload = 'auto';
 let pendingSeek = null;
 
 const ep       = () => DATA.episodes[state.ep];
+const seriesOf = () => DATA.series.find(s => s.id === state.series) || DATA.series[0];
 const isShadow = () => state.mode === 's';
 const audioSrc = () => isShadow() ? ep().audioShadow : ep().audio;
 const total    = () => isShadow() ? ep().durationShadow : ep().duration;
@@ -254,6 +389,7 @@ const fmt = s => {
 };
 
 function esc(s){ return s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+const WORD_RE = /[A-Za-z]+(?:['’\-][A-Za-z]+)*/g;
 
 function hl(text, chunks){
   const lower = text.toLowerCase();
@@ -266,34 +402,54 @@ function hl(text, chunks){
       i = lower.indexOf(cl, i+1);
     }
   });
-  let out = '', i = 0;
-  while(i < text.length){
-    if(mask[i]){
-      let j=i; while(j<text.length && mask[j]) j++;
-      out += '<mark>' + esc(text.slice(i,j)) + '</mark>';
-      i = j;
-    } else { out += esc(text[i]); i++; }
+  // emit [from, to) as <mark> runs / plain characters
+  let out = '', i = 0, m;
+  const emit = (from, to) => {
+    while(from < to){
+      if(mask[from]){
+        let j = from; while(j < to && mask[j]) j++;
+        out += '<mark>' + esc(text.slice(from, j)) + '</mark>';
+        from = j;
+      } else { out += esc(text[from]); from++; }
+    }
+  };
+  // every English word becomes a clickable span (for the vocabulary notebook)
+  WORD_RE.lastIndex = 0;
+  while((m = WORD_RE.exec(text))){
+    emit(i, m.index);
+    const w = m[0].toLowerCase();
+    out += '<span class="w" data-w="' + esc(w) + '"' + (NB.has(w) ? ' data-nb="1"' : '') + '>';
+    emit(m.index, m.index + m[0].length);
+    out += '</span>';
+    i = m.index + m[0].length;
   }
+  emit(i, text.length);
   return out;
 }
 
 function renderNav(){
-  $('#eps').innerHTML = DATA.episodes.map((e,i)=>`
-    <button class="ep${i===state.ep?' on':''}" data-i="${i}"${i===state.ep?' aria-current="true"':''}>
-      <span class="ep-num">${String(i+1).padStart(2,'0')}</span>
+  const S = seriesOf();
+  const items = DATA.episodes.map((e,i)=>({e,i})).filter(x => x.e.series === S.id);
+  $('#eps').innerHTML = items.map((x,k)=>`
+    <button class="ep${x.i===state.ep?' on':''}" data-i="${x.i}"${x.i===state.ep?' aria-current="true"':''}>
+      <span class="ep-num">${String(k+1).padStart(2,'0')}</span>
       <span class="ep-info">
-        <span class="ep-title">${esc(e.title)}</span>
-        <span class="ep-sub">${esc(e.titleEn)} · ${e.lines.length} 句</span>
+        <span class="ep-title">${esc(x.e.title)}</span>
+        <span class="ep-sub">${esc(x.e.titleEn)} · ${x.e.lines.length} 句</span>
       </span>
-      <span class="ep-dur">${fmt(e.duration)}</span>
+      <span class="ep-dur">${fmt(x.e.duration)}</span>
     </button>`).join('');
-  const tot = DATA.episodes.reduce((a,e)=>a+e.duration,0);
-  const cnt = DATA.episodes.reduce((a,e)=>a+e.lines.length,0);
-  $('#eps-total').textContent = `${DATA.episodes.length} 个场景 · ${cnt} 句 · 共 ${fmt(tot)}`;
+  const tot = items.reduce((a,x)=>a+x.e.duration,0);
+  const cnt = items.reduce((a,x)=>a+x.e.lines.length,0);
+  $('#eps-total').textContent = `${S.title} · ${S.sub} · ${items.length} 个场景 · ${cnt} 句 · 共 ${fmt(tot)}`;
+  $$('#series button').forEach(b => b.classList.toggle('on', +b.dataset.s === S.id));
 }
 
 function renderStage(){
-  const e = ep();
+  const e = ep(), S = seriesOf();
+  $('#crumb').textContent = S.title + ' · ' + S.sub + ' · 逐句精听';
+  $('#lg-a').textContent = e.roles[0];
+  $('#lg-b').textContent = e.roles[1];
   $('#ep-title').textContent = e.title;
   $('#ep-en').textContent    = e.titleEn;
   $('#chip-level').textContent = e.level;
@@ -335,6 +491,7 @@ function load(i, keepLine){
   const wasPlaying = !audio.paused && audio.readyState > 0;
   const prevActive = state.active;
   state.ep = i;
+  state.series = ep().series;
   state.range = null;
   if(!keepLine) setLoop(false);
   audio.pause();
@@ -455,6 +612,8 @@ $('#bar').addEventListener('click', e => {
 });
 
 $('#lines').addEventListener('click', e => {
+  const w = e.target.closest('.w');
+  if(w){ openWord(w); return; }          // a word: open the vocabulary card
   const li = e.target.closest('.line');
   if(li) playLine(+li.dataset.i);
 });
@@ -509,6 +668,8 @@ document.addEventListener('keydown', e => {
   if(e.metaKey || e.ctrlKey || e.altKey) return;
   const t = e.target;
   if(t && t.closest && t.closest('input,textarea,select,[contenteditable]')) return;
+  if(e.code === 'Escape'){ closeOverlays(); return; }
+  if(overlayOpen()) return;               // a card/drawer is open: keys go to it
   if(e.code === 'Space'){ e.preventDefault(); togglePlay(); }
   else if(e.code === 'ArrowRight' || e.code === 'ArrowLeft'){
     e.preventDefault();
@@ -518,7 +679,145 @@ document.addEventListener('keydown', e => {
   }
 });
 
+/* ---------- 生词本 (vocabulary notebook, saved in this browser) ---------- */
+const NB_KEY = 'listening.note.v1';
+const NB = {
+  data: {},
+  load(){ try{ this.data = JSON.parse(localStorage.getItem(NB_KEY)) || {}; }catch(e){ this.data = {}; } },
+  save(){ try{ localStorage.setItem(NB_KEY, JSON.stringify(this.data)); }catch(e){} },
+  has(w){ return !!this.data[w.toLowerCase()]; },                 // keyed by lowercase...
+  list(){ return Object.values(this.data).sort((a,b)=>b.t-a.t); },
+  add(w, i){                                                       // ...but keeps the spelling as met
+    const l = ep().lines[i];
+    this.data[w.toLowerCase()] = { w, ep: state.ep, line: i, en: l.en, zh: l.zh, t: Date.now(),
+                     src: seriesOf().title + ' · ' + ep().title + ' · 第 ' + (i+1) + ' 句' };
+    this.save();
+  },
+  remove(w){ delete this.data[w.toLowerCase()]; this.save(); },
+  clear(){ this.data = {}; this.save(); },
+};
+function renderNbCount(){
+  const n = String(NB.list().length);
+  $('#nb-count').textContent = n; $('#nb-count2').textContent = n;
+  $('#nb-count').classList.toggle('zero', n === '0'); $('#nb-count2').classList.toggle('zero', n === '0');
+}
+function markHits(){ $$('.w').forEach(el => { el.dataset.nb = NB.has(el.dataset.w) ? '1' : ''; }); }
+
+/* bold the word inside an example sentence */
+function exHtml(text, w){
+  const re = new RegExp('(^|[^A-Za-z])(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')(?=[^A-Za-z]|$)', 'gi');
+  return text.split(re).map((p,k) => k % 3 === 2 ? '<b>' + esc(p) + '</b>' : esc(p)).join('');
+}
+function say(text){
+  const SS = window.speechSynthesis, U = window.SpeechSynthesisUtterance;
+  if(!SS || !U) return;
+  try{ SS.cancel(); const u = new U(text); u.lang = 'en-US'; u.rate = 0.85; SS.speak(u); }catch(e){}
+}
+function overlayOpen(){ return $('#word-pop').classList.contains('show') || $('#nb').classList.contains('show'); }
+function closeOverlays(){
+  $('#word-pop').classList.remove('show'); $('#nb').classList.remove('show'); $('#backdrop').classList.remove('show');
+}
+function syncWpAdd(){
+  const on = !!(state.word && NB.has(state.word.w)), b = $('#wp-add');
+  b.classList.toggle('on', on);
+  b.textContent = on ? '✓ 已在生词本 · 点此移出' : '＋ 加入生词本';
+}
+function openWord(el){
+  const li = el.closest('.line'); if(!li) return;
+  const i = +li.dataset.i, l = ep().lines[i], w = el.dataset.w;
+  state.word = { w, show: el.textContent.trim(), i };
+  $('#wp-word').textContent = state.word.show;
+  $('#wp-src').textContent  = seriesOf().title + ' · ' + ep().title + ' · 第 ' + (i+1) + ' 句';
+  $('#wp-ex').innerHTML     = exHtml(l.en, w);
+  $('#wp-zh').textContent   = l.zh;
+  $('#wp-dict').href        = 'https://www.youdao.com/result?word=' + encodeURIComponent(w);
+  syncWpAdd();
+  $('#word-pop').classList.add('show'); $('#backdrop').classList.add('show');
+}
+function renderNb(){
+  const list = NB.list();
+  if(!list.length){
+    $('#nb-list').innerHTML = '<div class="nb-empty">还没有生词。<br>点句子里的任意单词 → 「加入生词本」。</div>';
+    return;
+  }
+  const groups = [];
+  list.forEach(r => {
+    let g = groups.find(x => x.src === r.src);
+    if(!g){ g = { src: r.src, items: [] }; groups.push(g); }
+    g.items.push(r);
+  });
+  $('#nb-list').innerHTML = groups.map(g => `
+    <div class="nb-group">
+      <div class="nb-src">${esc(g.src)}</div>
+      ${g.items.map(r => `
+      <div class="nb-item">
+        <div class="nb-row">
+          <span class="nb-word">${esc(r.w)}</span>
+          <button class="nb-ic say" data-say="${esc(r.w)}" title="朗读" aria-label="朗读">${ICON.say}</button>
+          <button class="nb-ic del" data-w="${esc(r.w.toLowerCase())}" title="移出生词本" aria-label="移出生词本">${ICON.x}</button>
+        </div>
+        <p class="nb-ex">${exHtml(r.en, r.w)}</p>
+        <p class="nb-zh">${esc(r.zh)}</p>
+      </div>`).join('')}
+    </div>`).join('');
+}
+$('#wp-add').addEventListener('click', () => {
+  if(!state.word) return;
+  const { w, i } = state.word;
+  NB.has(w) ? NB.remove(w) : NB.add(state.word.show, i);
+  syncWpAdd(); markHits(); renderNbCount(); renderNb();
+});
+$('#wp-say').addEventListener('click', () => { if(state.word) say(state.word.w); });
+$('#wp-close').addEventListener('click', closeOverlays);
+$('#backdrop').addEventListener('click', closeOverlays);
+$('#nb-open').addEventListener('click', () => {
+  closeOverlays(); renderNb();
+  $('#nb').classList.add('show'); $('#backdrop').classList.add('show');
+});
+$('#nb-close').addEventListener('click', closeOverlays);
+$('#nb-list').addEventListener('click', e => {
+  const d = e.target.closest('.nb-ic.del');
+  if(d){ NB.remove(d.dataset.w); renderNb(); renderNbCount(); markHits(); syncWpAdd(); return; }
+  const s = e.target.closest('.nb-ic.say');
+  if(s) say(s.dataset.say);
+});
+$('#nb-copy').addEventListener('click', () => {
+  const rows = NB.list().map(r => [r.w, r.en, r.zh, r.src].join('\t'));
+  if(!rows.length) return;
+  const text = rows.join('\n'), b = $('#nb-copy');
+  const done = () => { b.textContent = '已复制'; setTimeout(() => { b.textContent = '复制全部'; }, 1200); };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done, () => { if(window.prompt) window.prompt('复制下面的内容', text); });
+  } else if(window.prompt){ window.prompt('复制下面的内容', text); }
+});
+$('#nb-clear').addEventListener('click', () => {
+  if(!NB.list().length) return;
+  if(window.confirm && !window.confirm('确定清空生词本？')) return;
+  NB.clear(); renderNb(); renderNbCount(); markHits(); syncWpAdd();
+});
+
+/* ---------- series switcher ---------- */
+function switchSeries(s){
+  const first = DATA.episodes.findIndex(e => e.series === s);
+  if(first >= 0 && first !== state.ep) load(first, false);
+}
+$('#series').innerHTML = DATA.series.map(s =>
+  `<button data-s="${s.id}">${esc(s.title)}<small>${esc(s.sub)}</small></button>`).join('');
+$$('#series button').forEach(b => b.addEventListener('click', () => switchSeries(+b.dataset.s)));
+
+/* keep the mobile player glued under the (content-sized) scene bar */
+function fitRail(){
+  const de = document.documentElement, rail = $('.rail');
+  if(!de || !de.style || !de.style.setProperty || !rail) return;
+  if(window.matchMedia && !window.matchMedia('(max-width:900px)').matches) return;
+  de.style.setProperty('--scene-bar-height', rail.offsetHeight + 'px');
+}
+if(window.addEventListener) window.addEventListener('resize', fitRail);
+
+NB.load();
+renderNbCount();
 load(0, false);
+fitRail();
 requestAnimationFrame(tick);
 </script>
 </body>
