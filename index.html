@@ -44,8 +44,14 @@ body{
 .brand h1{font-size:15px;font-weight:650;letter-spacing:.02em;line-height:1.35}
 .brand h1 span{display:block;font-size:11.5px;font-weight:500;color:var(--ink-3);letter-spacing:.09em;text-transform:uppercase;margin-top:3px}
 .series{margin-top:26px}
-.series button{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;padding:5px 6px;line-height:1.2;white-space:nowrap}
-.series button small{font-size:9.5px;letter-spacing:.02em;opacity:.72}
+.series select{
+  width:100%;appearance:none;-webkit-appearance:none;font-family:inherit;font-size:13px;font-weight:600;color:var(--ink);
+  padding:9px 34px 9px 12px;border-radius:11px;border:1px solid var(--line);cursor:pointer;
+  background:rgba(255,255,255,.62) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%238B8577' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 11px center;
+  transition:border-color .16s ease,background-color .16s ease;
+}
+.series select:hover{border-color:#C9C0AC;background-color:var(--card)}
+.series select:focus-visible{outline:2px solid var(--b);outline-offset:1px}
 .eps{display:flex;flex-direction:column;gap:3px;margin-top:14px}
 .ep{
   display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:11px;
@@ -226,6 +232,11 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
 .nb-zh{font-size:11.5px;color:var(--ink-3);margin-top:4px;line-height:1.5}
 .nb-foot{display:flex;gap:8px;padding:14px 20px;border-top:1px solid var(--line)}
 .nb-foot .tbtn{flex:1;text-align:center}
+.nb-sync{display:block;width:calc(100% - 40px);margin:0 20px 12px;padding:7px;border-radius:9px;border:1px dashed var(--line);background:transparent;font-family:inherit;font-size:11.5px;color:var(--ink-3);text-align:center;cursor:pointer}
+.nb-sync:hover{border-style:solid;color:var(--ink-2)}
+.nb-sync.ok{color:var(--b);border-color:var(--b)}
+.nb-sync.busy{opacity:.6;cursor:default}
+.nb-sync.off,.nb-sync.setup,.nb-sync.badkey{color:#9A5B2E;border-color:#D9B896}
 
 @media (max-width:900px){
   :root{--scene-bar-height:136px}
@@ -236,9 +247,9 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
     padding:8px 12px;background:var(--paper);
     display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;gap:6px;align-items:center;
   }
-  .brand,.rail-foot,.ep-num,.ep-sub,.ep-dur,.series small{display:none}
-  .series{grid-column:1;grid-row:1;justify-self:start;margin:0}
-  .series button{padding:4px 10px}
+  .brand,.rail-foot,.ep-num,.ep-sub,.ep-dur{display:none}
+  .series{grid-column:1;grid-row:1;justify-self:stretch;min-width:0;max-width:100%;margin:0}
+  .series select{padding:5px 28px 5px 10px;font-size:12.5px;background-position:right 9px center}
   .rail > .nb-open{grid-column:2;grid-row:1;margin:0;width:auto;padding:4px 10px;font-size:11.5px;gap:6px}
   .nb-badge{min-width:18px;height:18px;font-size:10px;padding:0 5px}
   .eps{grid-column:1 / -1;grid-row:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:40px;gap:6px;margin-top:0}
@@ -264,9 +275,9 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
   <aside class="rail">
     <div class="brand">
       <div class="mark">听</div>
-      <h1>英语听力包<span>日常口语 · 逐句精听</span></h1>
+      <h1>英语听力包<span>A2 → C1 · 逐句精听</span></h1>
     </div>
-    <div class="seg series" id="series" aria-label="系列"></div>
+    <div class="series"><select id="series-select" aria-label="选择系列"></select></div>
     <nav class="eps" id="eps" aria-label="练习场景"></nav>
     <div class="rail-foot" id="eps-total"></div>
     <button class="nb-open" id="nb-open" title="生词本">
@@ -357,6 +368,7 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
     <button class="nb-x" id="nb-close" aria-label="关闭">✕</button>
   </div>
   <div class="nb-list" id="nb-list"></div>
+  <button class="nb-sync nokey" id="nb-sync">☁ 云同步：点此设置口令</button>
   <div class="nb-foot">
     <button class="tbtn" id="nb-copy">复制全部</button>
     <button class="tbtn" id="nb-clear">清空</button>
@@ -453,14 +465,14 @@ function renderNav(){
     </button>`).join('');
   const tot = items.reduce((a,x)=>a+x.e.duration,0);
   const cnt = items.reduce((a,x)=>a+x.e.lines.length,0);
-  $('#eps-total').textContent = `${S.title} · ${S.sub} · ${items.length} 个场景 · ${cnt} 句 · 共 ${fmt(tot)}`;
-  $$('#series button').forEach(b => b.classList.toggle('on', +b.dataset.s === S.id));
+  $('#eps-total').textContent = `${S.title} · ${S.sub} · ${S.level} · ${items.length} 个场景 · ${cnt} 句 · 共 ${fmt(tot)}`;
+  $('#series-select').value = S.id;
 }
 
 function renderStage(){
   hideSel();
   const e = ep(), S = seriesOf();
-  $('#crumb').textContent = S.title + ' · ' + S.sub + ' · 逐句精听';
+  $('#crumb').textContent = S.title + ' · ' + S.sub + ' · ' + S.level + ' · 逐句精听';
   $('#lg-a').textContent = e.roles[0];
   $('#lg-b').textContent = e.roles[1];
   $('#ep-title').textContent = e.title;
@@ -733,23 +745,95 @@ document.addEventListener('keydown', e => {
 });
 
 /* ---------- 生词本 (vocabulary notebook, saved in this browser) ---------- */
-const NB_KEY = 'listening.note.v1';
+const NB_KEY = 'listening.note.v1', NB_SKEY = 'listening.nb.key';
 const NB = {
-  data: {},
+  data: {},                                                     // { word: {w,en,zh,src,t,p}, __del: { word: deletedAt } }
   load(){ try{ this.data = JSON.parse(localStorage.getItem(NB_KEY)) || {}; }catch(e){ this.data = {}; } },
-  save(){ try{ localStorage.setItem(NB_KEY, JSON.stringify(this.data)); }catch(e){} },
-  has(w){ return !!this.data[w.toLowerCase()]; },                 // keyed by lowercase...
+  persist(){ try{ localStorage.setItem(NB_KEY, JSON.stringify(this.data)); }catch(e){} },
+  save(){ this.persist(); nbQueueSync(); },
+  has(w){ return !!(this.data[w.toLowerCase()] && this.data[w.toLowerCase()].w); }, // keyed by lowercase...
   phrases(){ return this.list().filter(r => r.p).map(r => r.w); }, // multi-word entries
-  list(){ return Object.values(this.data).sort((a,b)=>b.t-a.t); },
+  list(){ return Object.values(this.data).filter(r => r && r.w).sort((a,b)=>b.t-a.t); },
+  // merge the cloud copy: newest timestamp wins; __del tombstones propagate deletions both ways
+  merge(remote){
+    const R = remote || {}, D = R.__del || {}, L = this.data.__del || {}; let changed = false;
+    Object.keys(R).forEach(k => {
+      if(k === '__del') return;
+      const r = R[k], rt = (r && r.t) || 0;
+      if(!r || !r.w || (D[k] || 0) > rt || (L[k] || 0) > rt) return;    // deleted later on either side
+      const l = this.data[k];
+      if(l && l.w && (l.t || 0) >= rt) return;                          // local copy is not older
+      this.data[k] = r; delete L[k]; changed = true;
+    });
+    Object.keys(D).forEach(k => {
+      const l = this.data[k];
+      if(l && l.w && D[k] > (l.t || 0)){ delete this.data[k]; L[k] = D[k]; changed = true; }
+    });
+    if(Object.keys(L).length) this.data.__del = L;
+    return changed;
+  },
   add(w, i, p){                                                    // ...but keeps the spelling as met
     const l = ep().lines[i];
     this.data[w.toLowerCase()] = { w, ep: state.ep, line: i, en: l.en, zh: l.zh, t: Date.now(), p: p ? 1 : 0,
                      src: seriesOf().title + ' · ' + ep().title + ' · 第 ' + (i+1) + ' 句' };
     this.save();
   },
-  remove(w){ delete this.data[w.toLowerCase()]; this.save(); },
-  clear(){ this.data = {}; this.save(); },
+  remove(w){                                                  // keep a tombstone so the deletion syncs too
+    const k = w.toLowerCase(), L = this.data.__del = this.data.__del || {};
+    delete this.data[k]; L[k] = Date.now(); this.save();
+  },
+  clear(){
+    const L = Object.assign({}, this.data.__del || {});
+    this.list().forEach(r => { L[r.w.toLowerCase()] = Date.now(); });
+    this.data = { __del: L }; this.save();
+  },
 };
+/* ---------- 云端同步（Vercel Storage · Upstash） ---------- */
+let nbState = '', nbSyncBusy = false, nbSyncTimer = null;
+const NB_TXT = {
+  nokey:  '☁ 云同步：点此设置口令',
+  badkey: '☁ 口令不对，点此重设',
+  setup:  '☁ 云端还没连接（Vercel Storage）',
+  off:    '☁ 连不上，点此重试',
+  busy:   '☁ 同步中…',
+  ok:     '☁ 已同步到云端',
+};
+function nbSyncUI(st){
+  nbState = st; const b = $('#nb-sync'); if(!b) return;
+  b.className = 'nb-sync ' + st; b.textContent = NB_TXT[st]; b.disabled = st === 'busy';
+}
+const nbKey = () => (localStorage.getItem(NB_SKEY) || '').trim();
+function nbAskKey(){
+  const k = window.prompt('设置一个云同步口令（换设备时输入同一个口令就能同步）：', nbKey());
+  if(k === null) return false;
+  localStorage.setItem(NB_SKEY, k.trim());
+  return !!k.trim();
+}
+async function nbSyncNow(){
+  if(nbSyncBusy) return;
+  const key = nbKey();
+  if(!key){ nbSyncUI('nokey'); return; }
+  nbSyncBusy = true; nbSyncUI('busy');
+  const H = { 'x-nb-key': key, 'content-type': 'application/json' };
+  try{
+    const g = await fetch('api/notebook', { headers: H, cache: 'no-store' });
+    if(g.status === 401){ nbSyncUI('badkey'); return; }
+    if(!g.ok){ nbSyncUI('setup'); return; }
+    const { data } = await g.json();
+    if(NB.merge(data)){ NB.persist(); renderNb(); renderNbCount(); markHits(); syncWpAdd(); }
+    const p = await fetch('api/notebook', { method: 'POST', headers: H, body: JSON.stringify(NB.data) });
+    if(p.status === 401){ nbSyncUI('badkey'); return; }
+    if(!p.ok){ nbSyncUI('setup'); return; }
+    nbSyncUI('ok');
+  }catch(e){ nbSyncUI('off'); }
+  finally{ nbSyncBusy = false; }
+}
+function nbQueueSync(){ clearTimeout(nbSyncTimer); nbSyncTimer = setTimeout(nbSyncNow, 800); }
+$('#nb-sync').addEventListener('click', () => {
+  if(nbState === 'busy') return;
+  if(nbState === 'nokey' || nbState === 'badkey'){ if(!nbAskKey()) return; }
+  nbSyncNow();
+});
 function renderNbCount(){
   const n = String(NB.list().length);
   $('#nb-count').textContent = n; $('#nb-count2').textContent = n;
@@ -874,9 +958,14 @@ function switchSeries(s){
   const first = DATA.episodes.findIndex(e => e.series === s);
   if(first >= 0 && first !== state.ep) load(first, false);
 }
-$('#series').innerHTML = DATA.series.map(s =>
-  `<button data-s="${s.id}">${esc(s.title)}<small>${esc(s.sub)}</small></button>`).join('');
-$$('#series button').forEach(b => b.addEventListener('click', () => switchSeries(+b.dataset.s)));
+(function renderSeriesSelect(){
+  const stages = [];
+  DATA.series.forEach(s => { if(!stages.includes(s.stage)) stages.push(s.stage); });
+  $('#series-select').innerHTML = stages.map(st =>
+    `<optgroup label="${esc(st)}">` + DATA.series.filter(s => s.stage === st).map(s =>
+      `<option value="${s.id}">${esc(s.title)} · ${esc(s.sub)} · ${esc(s.level)}</option>`).join('') + '</optgroup>').join('');
+  $('#series-select').addEventListener('change', e => switchSeries(+e.target.value));
+})();
 
 /* keep the mobile player glued under the (content-sized) scene bar */
 function fitRail(){
@@ -890,6 +979,7 @@ if(window.addEventListener) window.addEventListener('resize', fitRail);
 NB.load();
 renderNbCount();
 load(0, false);
+nbSyncNow();
 fitRail();
 requestAnimationFrame(tick);
 </script>
