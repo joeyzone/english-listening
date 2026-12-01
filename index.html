@@ -232,7 +232,12 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
 .nb-zh{font-size:11.5px;color:var(--ink-3);margin-top:4px;line-height:1.5}
 .nb-foot{display:flex;gap:8px;padding:14px 20px;border-top:1px solid var(--line)}
 .nb-foot .tbtn{flex:1;text-align:center}
-.nb-sync{display:block;width:calc(100% - 40px);margin:0 20px 12px;padding:7px;border-radius:9px;border:1px dashed var(--line);background:transparent;font-family:inherit;font-size:11.5px;color:var(--ink-3);text-align:center;cursor:pointer}
+.nb-syncbox{padding:12px 20px 0;border-top:1px solid var(--line)}
+.nb-keyrow{display:flex;gap:8px}
+.nb-keyrow input{flex:1;min-width:0;font-family:inherit;font-size:13px;color:var(--ink);padding:7px 10px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.62)}
+.nb-keyrow input:focus{outline:2px solid var(--b);outline-offset:1px}
+.nb-keyrow .tbtn{flex:0 0 auto}
+.nb-sync{display:block;width:100%;margin:8px 0 12px;padding:7px;border-radius:9px;border:1px dashed var(--line);background:transparent;font-family:inherit;font-size:11.5px;color:var(--ink-3);text-align:center;cursor:pointer}
 .nb-sync:hover{border-style:solid;color:var(--ink-2)}
 .nb-sync.ok{color:var(--b);border-color:var(--b)}
 .nb-sync.busy{opacity:.6;cursor:default}
@@ -368,7 +373,13 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
     <button class="nb-x" id="nb-close" aria-label="关闭">✕</button>
   </div>
   <div class="nb-list" id="nb-list"></div>
-  <button class="nb-sync nokey" id="nb-sync">☁ 云同步：点此设置口令</button>
+  <div class="nb-syncbox">
+    <div class="nb-keyrow">
+      <input id="nb-key-in" type="text" autocomplete="off" spellcheck="false" placeholder="云同步口令" aria-label="云同步口令">
+      <button class="tbtn" id="nb-key-save">保存</button>
+    </div>
+    <button class="nb-sync nokey" id="nb-sync">☁ 还没设口令，填好口令点「保存」</button>
+  </div>
   <div class="nb-foot">
     <button class="tbtn" id="nb-copy">复制全部</button>
     <button class="tbtn" id="nb-clear">清空</button>
@@ -791,8 +802,8 @@ const NB = {
 /* ---------- 云端同步（Vercel Storage · Upstash） ---------- */
 let nbState = '', nbSyncBusy = false, nbSyncTimer = null;
 const NB_TXT = {
-  nokey:  '☁ 云同步：点此设置口令',
-  badkey: '☁ 口令不对，点此重设',
+  nokey:  '☁ 还没设口令，填好口令点「保存」',
+  badkey: '☁ 口令不对，改一下再点「保存」',
   setup:  '☁ 云端还没连接（Vercel Storage）',
   off:    '☁ 连不上，点此重试',
   busy:   '☁ 同步中…',
@@ -803,11 +814,12 @@ function nbSyncUI(st){
   b.className = 'nb-sync ' + st; b.textContent = NB_TXT[st]; b.disabled = st === 'busy';
 }
 const nbKey = () => (localStorage.getItem(NB_SKEY) || '').trim();
-function nbAskKey(){
-  const k = window.prompt('设置一个云同步口令（换设备时输入同一个口令就能同步）：', nbKey());
-  if(k === null) return false;
-  localStorage.setItem(NB_SKEY, k.trim());
-  return !!k.trim();
+function nbRenderKey(){ $('#nb-key-in').value = nbKey(); }
+function nbSaveKey(){
+  const k = $('#nb-key-in').value.trim();
+  k ? localStorage.setItem(NB_SKEY, k) : localStorage.removeItem(NB_SKEY);
+  $('#nb-key-in').value = k;
+  nbSyncNow();
 }
 async function nbSyncNow(){
   if(nbSyncBusy) return;
@@ -829,9 +841,11 @@ async function nbSyncNow(){
   finally{ nbSyncBusy = false; }
 }
 function nbQueueSync(){ clearTimeout(nbSyncTimer); nbSyncTimer = setTimeout(nbSyncNow, 800); }
-$('#nb-sync').addEventListener('click', () => {
+$('#nb-key-save').addEventListener('click', nbSaveKey);
+$('#nb-key-in').addEventListener('keydown', e => { if(e.key === 'Enter') nbSaveKey(); });
+$('#nb-sync').addEventListener('click', () => {          // status line doubles as "sync now"
   if(nbState === 'busy') return;
-  if(nbState === 'nokey' || nbState === 'badkey'){ if(!nbAskKey()) return; }
+  if(nbState === 'nokey' || nbState === 'badkey'){ $('#nb-key-in').focus(); return; }
   nbSyncNow();
 });
 function renderNbCount(){
@@ -928,7 +942,7 @@ $('#wp-say').addEventListener('click', () => { if(state.word) say(state.word.w);
 $('#wp-close').addEventListener('click', closeOverlays);
 $('#backdrop').addEventListener('click', closeOverlays);
 $('#nb-open').addEventListener('click', () => {
-  closeOverlays(); renderNb();
+  closeOverlays(); renderNb(); nbRenderKey();
   $('#nb').classList.add('show'); $('#backdrop').classList.add('show');
 });
 $('#nb-close').addEventListener('click', closeOverlays);
