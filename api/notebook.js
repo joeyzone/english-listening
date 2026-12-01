@@ -7,8 +7,8 @@ const KEY = 'notebook', MAX = 300 * 1024;
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   const URL_ = process.env.KV_REST_API_URL, TOKEN = process.env.KV_REST_API_TOKEN, PASS = process.env.NB_KEY;
-  if(!URL_ || !TOKEN || !PASS) return res.status(503).json({ error: 'not connected' });
-  if(req.headers['x-nb-key'] !== PASS) return res.status(401).json({ error: 'bad key' });
+  if(!PASS || req.headers['x-nb-key'] !== PASS) return res.status(401).json({ error: 'bad key' });   // key first: don't reveal storage status to strangers
+  if(!URL_ || !TOKEN) return res.status(503).json({ error: 'not connected' });
 
   const kv = async args => {
     const r = await fetch(URL_, { method: 'POST',
