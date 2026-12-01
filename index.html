@@ -188,6 +188,8 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
 .wpop.show{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
 .wp-top{display:flex;align-items:flex-start;gap:10px}
 .wp-word{font-family:var(--serif);font-size:28px;line-height:1.1}
+.wp-ipa{font-family:var(--sans);font-size:14px;color:var(--ink-3);margin-top:4px}
+.wp-def{font-size:14px;color:var(--ink-2);line-height:1.5;margin-top:4px}
 .wp-src{font-size:11px;color:var(--ink-3);margin-top:6px;letter-spacing:.02em}
 .wp-x{margin-left:auto;flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:0;background:transparent;color:var(--ink-3);cursor:pointer;display:grid;place-items:center}
 .wp-x:hover{background:var(--paper-2);color:var(--ink)}
@@ -353,6 +355,8 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
   <div class="wp-top">
     <div>
       <div class="wp-word" id="wp-word"></div>
+      <div class="wp-ipa" id="wp-ipa" hidden></div>
+      <p class="wp-def" id="wp-def" hidden></p>
       <div class="wp-src" id="wp-src"></div>
     </div>
     <button class="wp-x" id="wp-close" aria-label="关闭">✕</button>
@@ -894,6 +898,12 @@ function openWord(el){
   const chunk = (l.chunks || []).find(c => new RegExp('(^|[^A-Za-z])' + w + '(?=[^A-Za-z]|$)', 'i').test(c)) || '';
   state.word = { w, show: el.textContent.trim(), i, chunk: /\S+\s+\S+/.test(chunk) ? chunk : '' };
   $('#wp-word').textContent = state.word.show;
+  const [ipa, definition] = window.DICT?.[w] || [];
+  const ipaEl = $('#wp-ipa'), defEl = $('#wp-def');
+  ipaEl.textContent = ipa ? '/' + ipa + '/' : '';
+  ipaEl.hidden = !ipa;
+  defEl.textContent = definition || '';
+  defEl.hidden = !definition;
   $('#wp-src').textContent  = seriesOf().title + ' · ' + ep().title + ' · 第 ' + (i+1) + ' 句';
   $('#wp-ex').innerHTML     = exHtml(l.en, w);
   $('#wp-zh').textContent   = l.zh;
