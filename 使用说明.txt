@@ -1,7 +1,7 @@
 英语听力包（42 个场景 · 7 个系列 · 从 A2 到 C1）
 
 【怎么打开】
-网页版：https://english-listening-week-1.vercel.app（手机、电脑都能用）
+网页版：https://english-ears.vercel.app（手机、电脑都能用；旧地址 english-listening-week-1.vercel.app 也还能用）
 离线版：双击 index.html，用浏览器打开就行（Safari / Chrome 都可以），不用装任何软件。
 
 【七个系列，按阶段分组】
