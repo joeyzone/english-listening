@@ -375,7 +375,7 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
   <div class="nb-list" id="nb-list"></div>
   <div class="nb-syncbox">
     <div class="nb-keyrow">
-      <input id="nb-key-in" type="text" autocomplete="off" spellcheck="false" placeholder="云同步口令" aria-label="云同步口令">
+      <input id="nb-key-in" type="text" autocomplete="off" spellcheck="false" placeholder="你的专属口令（至少 4 位）" aria-label="专属口令">
       <button class="tbtn" id="nb-key-save">保存</button>
     </div>
     <button class="nb-sync nokey" id="nb-sync">☁ 还没设口令，填好口令点「保存」</button>
@@ -803,7 +803,7 @@ const NB = {
 let nbState = '', nbSyncBusy = false, nbSyncTimer = null;
 const NB_TXT = {
   nokey:  '☁ 还没设口令，填好口令点「保存」',
-  badkey: '☁ 口令不对，改一下再点「保存」',
+  badkey: '☁ 口令至少 4 位，字母或数字，改一下再保存',
   setup:  '☁ 云端还没连接（Vercel Storage）',
   off:    '☁ 连不上，点此重试',
   busy:   '☁ 同步中…',

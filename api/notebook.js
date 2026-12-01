@@ -1,14 +1,17 @@
 // 生词本云同步 —— Vercel Storage（Upstash for Redis）
 // 在 Vercel 控制台 Storage → Create Database → Upstash for Redis 后，
-// 会自动注入 KV_REST_API_URL / KV_REST_API_TOKEN；再用 NB_KEY 环境变量设一个口令。
+// 会自动注入 KV_REST_API_URL / KV_REST_API_TOKEN。
+// 口令即身份：每个口令（4~32 位，字母/数字/-/_）对应一本独立的生词本，存在 nb:<sha256(口令)> 下。
 // GET  → { data: <生词本 JSON> }   POST（body = 生词本 JSON）→ { ok: true }
-const KEY = 'notebook', MAX = 300 * 1024;
+const crypto = require('crypto'), MAX = 300 * 1024;
+const keyOf = pass => 'nb:' + crypto.createHash('sha256').update(pass).digest('hex');
 
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
-  const URL_ = process.env.KV_REST_API_URL, TOKEN = process.env.KV_REST_API_TOKEN, PASS = process.env.NB_KEY;
-  if(!PASS || req.headers['x-nb-key'] !== PASS) return res.status(401).json({ error: 'bad key' });   // key first: don't reveal storage status to strangers
+  const URL_ = process.env.KV_REST_API_URL, TOKEN = process.env.KV_REST_API_TOKEN, PASS = req.headers['x-nb-key'] || '';
+  if(!/^[A-Za-z0-9_-]{4,32}$/.test(PASS)) return res.status(401).json({ error: 'bad key' });   // key first: don't reveal storage status to strangers
   if(!URL_ || !TOKEN) return res.status(503).json({ error: 'not connected' });
+  const KEY = keyOf(PASS);
 
   const kv = async args => {
     const r = await fetch(URL_, { method: 'POST',
