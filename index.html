@@ -222,6 +222,8 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
 .nb-item + .nb-item{margin-top:6px}
 .nb-row{display:flex;align-items:center;gap:4px}
 .nb-word{font-family:var(--serif);font-size:19px;line-height:1.2}
+.nb-ipa{font-family:var(--sans);font-size:12px;color:var(--ink-3);white-space:nowrap}
+.nb-def{font-size:12.5px;color:var(--ink-2);margin-top:5px;line-height:1.5}
 .nb-tag{display:inline-block;font-family:var(--sans);font-size:9.5px;letter-spacing:.08em;padding:2px 6px;border-radius:999px;background:var(--b-wash);color:var(--b);vertical-align:2px;margin-left:6px}
 .nb-ic{width:28px;height:28px;border-radius:50%;border:0;background:transparent;color:var(--ink-3);cursor:pointer;display:grid;place-items:center;margin-left:4px}
 .nb-ic:hover{background:var(--paper-2);color:var(--ink)}
@@ -389,6 +391,7 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
 <button class="sel-add" id="sel-add" type="button">＋ 生词本</button>
 
 <script src="data.js"></script>
+<script src="dict.js"></script>
 <script>
 const DATA = window.DATA;
 const $  = (s, r=document) => r.querySelector(s);
@@ -920,16 +923,20 @@ function renderNb(){
   $('#nb-list').innerHTML = groups.map(g => `
     <div class="nb-group">
       <div class="nb-src">${esc(g.src)}</div>
-      ${g.items.map(r => `
+      ${g.items.map(r => {
+        const d = r.p ? null : (window.DICT || {})[r.w.toLowerCase()];     // 音标 + 简短中文（短语不查）
+        return `
       <div class="nb-item">
         <div class="nb-row">
           <span class="nb-word">${esc(r.w)}${r.p ? '<span class="nb-tag">短语</span>' : ''}</span>
+          ${d && d[0] ? `<span class="nb-ipa">/${esc(d[0])}/</span>` : ''}
           <button class="nb-ic say" data-say="${esc(r.w)}" title="朗读" aria-label="朗读">${ICON.say}</button>
           <button class="nb-ic del" data-w="${esc(r.w.toLowerCase())}" title="移出生词本" aria-label="移出生词本">${ICON.x}</button>
         </div>
+        ${d && d[1] ? `<p class="nb-def">${esc(d[1])}</p>` : ''}
         <p class="nb-ex">${exHtml(r.en, r.w)}</p>
         <p class="nb-zh">${esc(r.zh)}</p>
-      </div>`).join('')}
+      </div>`; }).join('')}
     </div>`).join('');
 }
 $('#wp-add').addEventListener('click', () => {
