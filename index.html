@@ -303,6 +303,7 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
       <span class="chip" id="chip-level"></span>
       <span class="chip" id="chip-lines"></span>
       <span class="chip" id="chip-dur"></span>
+      <a class="chip" id="speak-link" href="speaking.html?id=ep1">脱稿开口</a>
       <a class="chip" href="study-plan.html">半年练习表</a>
     </div>
 
@@ -502,6 +503,7 @@ function renderStage(){
   hideSel();
   const e = ep(), S = seriesOf();
   $('#crumb').textContent = S.title + ' · ' + S.sub + ' · ' + S.level + ' · 逐句精听';
+  $('#speak-link').href = 'speaking.html?id=' + e.id;
   $('#lg-a').textContent = e.roles[0];
   $('#lg-b').textContent = e.roles[1];
   $('#ep-title').textContent = e.title;
