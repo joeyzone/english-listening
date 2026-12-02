@@ -48,6 +48,13 @@ window.DATA = {
    "sub": "习语与抽象话题",
    "stage": "地道",
    "level": "C1"
+  },
+  {
+   "id": 8,
+   "title": "系列 8",
+   "sub": "没听清时，怎么接话",
+   "stage": "日常",
+   "level": "A2-B1"
   }
  ],
  "episodes": [
@@ -8887,6 +8894,784 @@ window.DATA = {
      "s": [
       116.24,
       119.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep43",
+   "series": 8,
+   "title": "十五还是五十",
+   "titleEn": "Fifteen or Fifty?",
+   "level": "A2-B1",
+   "roles": [
+    "前台",
+    "你"
+   ],
+   "audio": "audio/ep43.m4a",
+   "audioShadow": "audio/ep43_s.m4a",
+   "duration": 28.69,
+   "durationShadow": 56.41,
+   "lines": [
+    {
+     "who": 0,
+     "en": "I've got you down for two fifteen.",
+     "zh": "我给你登记的是两点十五。",
+     "chunks": [
+      "got you down for"
+     ],
+     "start": 0.0,
+     "end": 1.9,
+     "s": [
+      0.0,
+      4.37
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Sorry, did you say two fifteen or two fifty?",
+     "zh": "不好意思，你说的是两点十五还是两点五十？",
+     "chunks": [
+      "did you say"
+     ],
+     "start": 2.75,
+     "end": 5.74,
+     "s": [
+      5.22,
+      11.82
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Two fifteen. A quarter past two.",
+     "zh": "两点十五，两点过一刻。",
+     "chunks": [
+      "a quarter past two"
+     ],
+     "start": 6.59,
+     "end": 8.76,
+     "s": [
+      12.67,
+      17.62
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Ah, fifteen. Thanks. What time should I get there?",
+     "zh": "噢，十五分。谢谢。我几点到合适？",
+     "chunks": [
+      "what time should I get there"
+     ],
+     "start": 9.61,
+     "end": 13.0,
+     "s": [
+      18.47,
+      25.9
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Around two would be good. There's a short form to fill out.",
+     "zh": "两点左右比较好，有张简短的表要填。",
+     "chunks": [
+      "a short form to fill out"
+     ],
+     "start": 13.85,
+     "end": 17.1,
+     "s": [
+      26.75,
+      33.88
+     ]
+    },
+    {
+     "who": 1,
+     "en": "So I should come in at two, and the appointment is at two fifteen?",
+     "zh": "所以我两点到，两点十五开始，对吗？",
+     "chunks": [
+      "come in at two"
+     ],
+     "start": 17.95,
+     "end": 21.96,
+     "s": [
+      34.73,
+      43.43
+     ]
+    },
+    {
+     "who": 0,
+     "en": "That's right. Just give your name at the front desk.",
+     "zh": "对。到前台报一下名字就行。",
+     "chunks": [
+      "at the front desk"
+     ],
+     "start": 22.81,
+     "end": 25.35,
+     "s": [
+      44.28,
+      49.96
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Great, I'll put that in my calendar now.",
+     "zh": "好，我这就记到日历里。",
+     "chunks": [
+      "put that in my calendar"
+     ],
+     "start": 26.2,
+     "end": 28.69,
+     "s": [
+      50.81,
+      56.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep44",
+   "series": 8,
+   "title": "到底在哪个门见",
+   "titleEn": "Which Entrance?",
+   "level": "A2-B1",
+   "roles": [
+    "朋友",
+    "你"
+   ],
+   "audio": "audio/ep44.m4a",
+   "audioShadow": "audio/ep44_s.m4a",
+   "duration": 26.9,
+   "durationShadow": 52.74,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Hey, I'm by the entrance. Where are you?",
+     "zh": "嘿，我在入口这儿。你到哪儿了？",
+     "chunks": [
+      "by the entrance"
+     ],
+     "start": 0.0,
+     "end": 2.35,
+     "s": [
+      0.0,
+      5.29
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Me too. Can you see the big clock?",
+     "zh": "我也在入口。你看得到那座大钟吗？",
+     "chunks": [
+      "can you see"
+     ],
+     "start": 3.2,
+     "end": 5.5,
+     "s": [
+      6.14,
+      11.34
+     ]
+    },
+    {
+     "who": 0,
+     "en": "A clock? All I can see is a flower shop.",
+     "zh": "钟？我这边只看得到一家花店。",
+     "chunks": [
+      "all I can see"
+     ],
+     "start": 6.35,
+     "end": 8.74,
+     "s": [
+      12.19,
+      17.57
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Oh, you must be on the other side of the station.",
+     "zh": "噢，你应该是在车站另一边。",
+     "chunks": [
+      "the other side"
+     ],
+     "start": 9.59,
+     "end": 12.41,
+     "s": [
+      18.42,
+      24.67
+     ]
+    },
+    {
+     "who": 0,
+     "en": "You mean the side by the bus stops?",
+     "zh": "你是说公交站这边？",
+     "chunks": [
+      "you mean"
+     ],
+     "start": 13.26,
+     "end": 15.07,
+     "s": [
+      25.52,
+      29.72
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Exactly. Stay where you are. I'll come to you.",
+     "zh": "对。你就待在那儿，我过去找你。",
+     "chunks": [
+      "stay where you are"
+     ],
+     "start": 15.92,
+     "end": 18.99,
+     "s": [
+      30.57,
+      37.35
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Okay. I'm right outside the flower shop, in a green jacket.",
+     "zh": "好。我就在花店门口，穿着绿色外套。",
+     "chunks": [
+      "right outside"
+     ],
+     "start": 19.84,
+     "end": 23.45,
+     "s": [
+      38.2,
+      46.07
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Wait, I see you now. Look to your left!",
+     "zh": "等等，我看到你了。往你左边看！",
+     "chunks": [
+      "look to your left"
+     ],
+     "start": 24.3,
+     "end": 26.9,
+     "s": [
+      46.92,
+      52.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep45",
+   "series": 8,
+   "title": "同事说的那个词是什么意思",
+   "titleEn": "What Does That Mean?",
+   "level": "A2-B1",
+   "roles": [
+    "同事",
+    "你"
+   ],
+   "audio": "audio/ep45.m4a",
+   "audioShadow": "audio/ep45_s.m4a",
+   "duration": 26.81,
+   "durationShadow": 52.56,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Could you take a first pass at this email?",
+     "zh": "这封邮件你能先起个草吗？",
+     "chunks": [
+      "take a first pass at"
+     ],
+     "start": 0.0,
+     "end": 2.09,
+     "s": [
+      0.0,
+      4.77
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Sure. What do you mean by a first pass?",
+     "zh": "可以。你说的「先来一遍」具体指什么？",
+     "chunks": [
+      "what do you mean by"
+     ],
+     "start": 2.94,
+     "end": 5.33,
+     "s": [
+      5.62,
+      10.99
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Just write a rough draft. We can clean it up together.",
+     "zh": "先写个初稿就行，我们可以一起改。",
+     "chunks": [
+      "write a rough draft",
+      "clean it up"
+     ],
+     "start": 6.18,
+     "end": 9.1,
+     "s": [
+      11.84,
+      18.32
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Oh, so it doesn't have to be ready to send yet?",
+     "zh": "噢，也就是说，暂时不用写到能直接发出去的程度？",
+     "chunks": [
+      "ready to send"
+     ],
+     "start": 9.95,
+     "end": 12.68,
+     "s": [
+      19.17,
+      25.24
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Exactly. I just need something to work with.",
+     "zh": "对。先有点东西，我就好接着改。",
+     "chunks": [
+      "something to work with"
+     ],
+     "start": 13.53,
+     "end": 16.09,
+     "s": [
+      26.09,
+      31.82
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Got it. Who's going to read it?",
+     "zh": "明白了。这封邮件是写给谁的？",
+     "chunks": [
+      "who's going to read it"
+     ],
+     "start": 16.94,
+     "end": 18.91,
+     "s": [
+      32.67,
+      37.18
+     ]
+    },
+    {
+     "who": 0,
+     "en": "The new team. They want to know what happens on day one.",
+     "zh": "给新团队的人。他们想知道第一天有什么安排。",
+     "chunks": [
+      "on day one"
+     ],
+     "start": 19.76,
+     "end": 22.74,
+     "s": [
+      38.03,
+      44.63
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Okay, I'll start with the plan for Monday morning.",
+     "zh": "好，那我就从周一上午的安排写起。",
+     "chunks": [
+      "I'll start with"
+     ],
+     "start": 23.59,
+     "end": 26.81,
+     "s": [
+      45.48,
+      52.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep46",
+   "series": 8,
+   "title": "一时想不起名字",
+   "titleEn": "The Word on the Tip of My Tongue",
+   "level": "A2-B1",
+   "roles": [
+    "店员",
+    "你"
+   ],
+   "audio": "audio/ep46.m4a",
+   "audioShadow": "audio/ep46_s.m4a",
+   "duration": 29.25,
+   "durationShadow": 57.62,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Can I help you find something?",
+     "zh": "有什么需要我帮你找的吗？",
+     "chunks": [
+      "help you find"
+     ],
+     "start": 0.0,
+     "end": 1.6,
+     "s": [
+      0.0,
+      3.76
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Yeah, I'm looking for something for my bike. The word's slipped my mind.",
+     "zh": "嗯，我想找一样自行车用的东西，一下子想不起叫什么了。",
+     "chunks": [
+      "slipped my mind"
+     ],
+     "start": 2.45,
+     "end": 6.99,
+     "s": [
+      4.61,
+      14.41
+     ]
+    },
+    {
+     "who": 0,
+     "en": "What's it for?",
+     "zh": "它是用来做什么的？",
+     "chunks": [
+      "what's it for"
+     ],
+     "start": 7.84,
+     "end": 8.87,
+     "s": [
+      15.26,
+      17.91
+     ]
+    },
+    {
+     "who": 1,
+     "en": "You use it to put air in the tires.",
+     "zh": "用它给车胎打气。",
+     "chunks": [
+      "you use it to"
+     ],
+     "start": 9.72,
+     "end": 12.19,
+     "s": [
+      18.76,
+      24.31
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Oh, a bike pump! Do you want one you can carry with you?",
+     "zh": "噢，打气筒！想要能随身带的那种吗？",
+     "chunks": [
+      "a bike pump",
+      "carry with you"
+     ],
+     "start": 13.04,
+     "end": 16.16,
+     "s": [
+      25.16,
+      32.03
+     ]
+    },
+    {
+     "who": 1,
+     "en": "That's the word! Yeah, something small enough to fit in my bag.",
+     "zh": "对，就是这个词！嗯，最好小到能塞进包里。",
+     "chunks": [
+      "that's the word",
+      "fit in my bag"
+     ],
+     "start": 17.01,
+     "end": 21.08,
+     "s": [
+      32.88,
+      41.71
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Try this one. It's about the size of a banana.",
+     "zh": "看看这个，差不多一根香蕉那么大。",
+     "chunks": [
+      "about the size of"
+     ],
+     "start": 21.93,
+     "end": 24.66,
+     "s": [
+      42.56,
+      48.64
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Perfect. My bag's small, but I can fit a banana in there.",
+     "zh": "正合适。我包虽小，一根香蕉还是装得下的。",
+     "chunks": [
+      "I can fit"
+     ],
+     "start": 25.51,
+     "end": 29.25,
+     "s": [
+      49.49,
+      57.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep47",
+   "series": 8,
+   "title": "电话里漏听了半句",
+   "titleEn": "You Cut Out for a Second",
+   "level": "A2-B1",
+   "roles": [
+    "同事",
+    "你"
+   ],
+   "audio": "audio/ep47.m4a",
+   "audioShadow": "audio/ep47_s.m4a",
+   "duration": 28.82,
+   "durationShadow": 56.67,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Hey, can you pick up the keys on your way in?",
+     "zh": "嘿，你来的路上能顺便拿一下钥匙吗？",
+     "chunks": [
+      "on your way in"
+     ],
+     "start": 0.0,
+     "end": 2.35,
+     "s": [
+      0.0,
+      5.29
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Sure. Where did you leave them?",
+     "zh": "行。你把钥匙放哪儿了？",
+     "chunks": [
+      "where did you leave them"
+     ],
+     "start": 3.2,
+     "end": 4.97,
+     "s": [
+      6.14,
+      10.25
+     ]
+    },
+    {
+     "who": 0,
+     "en": "In the top drawer, under the blue folder.",
+     "zh": "在最上面的抽屉里，蓝色文件夹下面。",
+     "chunks": [
+      "in the top drawer"
+     ],
+     "start": 5.82,
+     "end": 8.12,
+     "s": [
+      11.1,
+      16.3
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Sorry, you cut out for a second. I heard “top drawer.” What came after that?",
+     "zh": "不好意思，刚刚断了一下。我听到了「最上面的抽屉」，后面说什么来着？",
+     "chunks": [
+      "you cut out for a second",
+      "what came after that"
+     ],
+     "start": 8.97,
+     "end": 13.96,
+     "s": [
+      17.15,
+      27.87
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Under the blue folder. There are two sets of keys in there.",
+     "zh": "在蓝色文件夹下面。里面有两串钥匙。",
+     "chunks": [
+      "two sets of keys"
+     ],
+     "start": 14.81,
+     "end": 17.93,
+     "s": [
+      28.72,
+      35.58
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Okay, which set do you need?",
+     "zh": "好，你需要哪串？",
+     "chunks": [
+      "which set"
+     ],
+     "start": 18.78,
+     "end": 20.72,
+     "s": [
+      36.43,
+      40.89
+     ]
+    },
+    {
+     "who": 0,
+     "en": "The one with the red tag. The other set is for the garage.",
+     "zh": "带红色标签的那串。另一串是车库的。",
+     "chunks": [
+      "the one with the red tag"
+     ],
+     "start": 21.57,
+     "end": 24.92,
+     "s": [
+      41.74,
+      49.09
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Blue folder, red tag. Got it. See you in ten.",
+     "zh": "蓝文件夹，红标签。记住了，十分钟后见。",
+     "chunks": [
+      "see you in ten"
+     ],
+     "start": 25.77,
+     "end": 28.82,
+     "s": [
+      49.94,
+      56.67
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep48",
+   "series": 8,
+   "title": "说错了，怎么改口",
+   "titleEn": "Let Me Say That Again",
+   "level": "A2-B1",
+   "roles": [
+    "邻居",
+    "你"
+   ],
+   "audio": "audio/ep48.m4a",
+   "audioShadow": "audio/ep48_s.m4a",
+   "duration": 31.96,
+   "durationShadow": 63.1,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Thanks for feeding my cat while I'm away.",
+     "zh": "谢谢你在我出门这几天帮忙喂猫。",
+     "chunks": [
+      "while I'm away"
+     ],
+     "start": 0.0,
+     "end": 2.33,
+     "s": [
+      0.0,
+      5.25
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Happy to. You leave on Thursday, right?",
+     "zh": "乐意帮忙。你周四走，对吧？",
+     "chunks": [
+      "happy to"
+     ],
+     "start": 3.18,
+     "end": 5.69,
+     "s": [
+      6.1,
+      11.74
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Friday, actually. But could you come by Thursday evening for the key?",
+     "zh": "其实是周五走。不过你能周四晚上过来拿钥匙吗？",
+     "chunks": [
+      "come by"
+     ],
+     "start": 6.54,
+     "end": 10.62,
+     "s": [
+      12.59,
+      21.42
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Sure. I'll feed her Thursday night, then.",
+     "zh": "行，那我周四晚上喂她。",
+     "chunks": [
+      "Thursday night"
+     ],
+     "start": 11.47,
+     "end": 13.98,
+     "s": [
+      22.27,
+      27.91
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Oh, let me say that again. Thursday is just for the key.",
+     "zh": "噢，我再说清楚点。周四只是来拿钥匙。",
+     "chunks": [
+      "let me say that again"
+     ],
+     "start": 14.83,
+     "end": 18.03,
+     "s": [
+      28.76,
+      35.8
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Ah, I see. When's her first meal with me?",
+     "zh": "噢，明白了。那我从哪一顿开始喂？",
+     "chunks": [
+      "I see"
+     ],
+     "start": 18.88,
+     "end": 21.79,
+     "s": [
+      36.65,
+      43.08
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Friday morning. She'll show you where the food is. Trust me.",
+     "zh": "周五早上。她自己会领你去找猫粮的，相信我。",
+     "chunks": [
+      "trust me"
+     ],
+     "start": 22.64,
+     "end": 25.94,
+     "s": [
+      43.93,
+      51.19
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Thursday for the key, Friday for breakfast. I think even I can remember that.",
+     "zh": "周四拿钥匙，周五喂早饭。这下连我都记得住了。",
+     "chunks": [
+      "even I can remember that"
+     ],
+     "start": 26.79,
+     "end": 31.96,
+     "s": [
+      52.04,
+      63.1
      ]
     }
    ]
