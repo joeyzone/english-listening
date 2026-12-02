@@ -261,7 +261,7 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
   .series select{padding:5px 28px 5px 10px;font-size:12.5px;background-position:right 9px center}
   .rail > .nb-open{grid-column:2;grid-row:1;margin:0;width:auto;padding:4px 10px;font-size:11.5px;gap:6px}
   .nb-badge{min-width:18px;height:18px;font-size:10px;padding:0 5px}
-  .eps{grid-column:1 / -1;grid-row:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:40px;gap:6px;margin-top:0}
+  .eps{grid-column:1 / -1;grid-row:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:40px;max-height:132px;overflow-y:auto;gap:6px;margin-top:0}
   .ep{
     grid-template-columns:minmax(0,1fr);min-width:0;padding:3px 5px;text-align:center;
     background:rgba(255,255,255,.42);border-color:var(--line);
@@ -303,6 +303,7 @@ kbd{font-family:var(--mono);font-size:9.5px;padding:1px 4px;border-radius:3px;bo
       <span class="chip" id="chip-level"></span>
       <span class="chip" id="chip-lines"></span>
       <span class="chip" id="chip-dur"></span>
+      <a class="chip" href="study-plan.html">半年练习表</a>
     </div>
 
     <div class="player">
@@ -487,6 +488,14 @@ function renderNav(){
   const cnt = items.reduce((a,x)=>a+x.e.lines.length,0);
   $('#eps-total').textContent = `${S.title} · ${S.sub} · ${S.level} · ${items.length} 个场景 · ${cnt} 句 · 共 ${fmt(tot)}`;
   $('#series-select').value = S.id;
+  const nav = $('#eps');
+  if(nav.scrollHeight > nav.clientHeight){
+    const active = nav.querySelector('.ep.on').getBoundingClientRect();
+    const bounds = nav.getBoundingClientRect();
+    if(active.bottom > bounds.bottom) nav.scrollTop += active.bottom - bounds.bottom;
+    if(active.top < bounds.top) nav.scrollTop += active.top - bounds.top;
+  }
+  fitRail();
 }
 
 function renderStage(){
@@ -1017,9 +1026,9 @@ if(window.addEventListener) window.addEventListener('resize', fitRail);
 
 NB.load();
 renderNbCount();
-load(0, false);
+const initialScene = new URLSearchParams(window.location?.search).get('scene');
+load(Math.max(0, DATA.episodes.findIndex(e => e.id === initialScene)), false);
 nbSyncNow();
-fitRail();
 requestAnimationFrame(tick);
 </script>
 </body>

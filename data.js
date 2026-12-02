@@ -55,6 +55,27 @@ window.DATA = {
    "sub": "没听清时，怎么接话",
    "stage": "日常",
    "level": "A2-B1"
+  },
+  {
+   "id": 9,
+   "title": "系列 9",
+   "sub": "日常办事",
+   "stage": "日常",
+   "level": "A2-B1"
+  },
+  {
+   "id": 10,
+   "title": "系列 10",
+   "sub": "一起把工作做好",
+   "stage": "职场",
+   "level": "B1-B2"
+  },
+  {
+   "id": 11,
+   "title": "系列 11",
+   "sub": "跟朋友聊下去",
+   "stage": "人际",
+   "level": "B1-B2"
   }
  ],
  "episodes": [
@@ -9672,6 +9693,3092 @@ window.DATA = {
      "s": [
       52.04,
       63.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep49",
+   "series": 9,
+   "title": "拼桌前先问一句",
+   "titleEn": "Is This Seat Taken?",
+   "level": "A2-B1",
+   "roles": [
+    "食客",
+    "你"
+   ],
+   "audio": "audio/ep49.m4a",
+   "audioShadow": "audio/ep49_s.m4a",
+   "duration": 20.46,
+   "durationShadow": 40.37,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Looking for a seat? It's packed today.",
+     "zh": "找位子吗？今天人挤人。",
+     "chunks": [
+      "it's packed"
+     ],
+     "start": 0.0,
+     "end": 2.2,
+     "s": [
+      0.0,
+      4.98
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Yeah. Is anyone sitting here?",
+     "zh": "是啊。这儿有人坐吗？",
+     "chunks": [
+      "is anyone sitting here"
+     ],
+     "start": 3.05,
+     "end": 4.92,
+     "s": [
+      5.83,
+      10.16
+     ]
+    },
+    {
+     "who": 0,
+     "en": "My friend's on her way, but the chair on the end is free.",
+     "zh": "我朋友正在过来，不过最边上那把椅子空着。",
+     "chunks": [
+      "on her way"
+     ],
+     "start": 5.77,
+     "end": 8.85,
+     "s": [
+      11.01,
+      17.79
+     ]
+    },
+    {
+     "who": 1,
+     "en": "The one by the window? Perfect. Mind if I slide past you?",
+     "zh": "靠窗那把？太好了。我能从你身边挤过去吗？",
+     "chunks": [
+      "mind if I"
+     ],
+     "start": 9.7,
+     "end": 13.73,
+     "s": [
+      18.64,
+      27.39
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Go ahead. Let me move my coat.",
+     "zh": "请过吧。我把外套挪一下。",
+     "chunks": [
+      "let me move"
+     ],
+     "start": 14.58,
+     "end": 16.56,
+     "s": [
+      28.24,
+      32.78
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Thanks. I was about to eat my lunch standing up.",
+     "zh": "谢谢。我差点就要站着吃午饭了。",
+     "chunks": [
+      "I was about to"
+     ],
+     "start": 17.41,
+     "end": 20.46,
+     "s": [
+      33.63,
+      40.37
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep50",
+   "series": 9,
+   "title": "想买的尺码只剩一件",
+   "titleEn": "Could You Hold This?",
+   "level": "A2-B1",
+   "roles": [
+    "店员",
+    "你"
+   ],
+   "audio": "audio/ep50.m4a",
+   "audioShadow": "audio/ep50_s.m4a",
+   "duration": 21.49,
+   "durationShadow": 42.47,
+   "lines": [
+    {
+     "who": 0,
+     "en": "How did the jacket fit?",
+     "zh": "夹克穿起来合身吗？",
+     "chunks": [
+      "how did the jacket fit"
+     ],
+     "start": 0.0,
+     "end": 1.51,
+     "s": [
+      0.0,
+      3.59
+     ]
+    },
+    {
+     "who": 1,
+     "en": "A little tight across the shoulders. Do you have the next size up?",
+     "zh": "肩膀有点紧。有大一号的吗？",
+     "chunks": [
+      "the next size up"
+     ],
+     "start": 2.36,
+     "end": 6.46,
+     "s": [
+      4.44,
+      13.31
+     ]
+    },
+    {
+     "who": 0,
+     "en": "We're out of it in green. There's a blue one at our other store.",
+     "zh": "绿色的断码了。另一家店还有一件蓝的。",
+     "chunks": [
+      "we're out of it"
+     ],
+     "start": 7.31,
+     "end": 10.53,
+     "s": [
+      14.16,
+      21.25
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Blue works. Could they hold it for me until tonight?",
+     "zh": "蓝色也行。他们能帮我留到今晚吗？",
+     "chunks": [
+      "hold it for me"
+     ],
+     "start": 11.38,
+     "end": 14.67,
+     "s": [
+      22.1,
+      29.31
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Let me call. What name should I put it under?",
+     "zh": "我打电话问问。留什么名字？",
+     "chunks": [
+      "what name should I put it under"
+     ],
+     "start": 15.52,
+     "end": 18.03,
+     "s": [
+      30.16,
+      35.8
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Sam. I'll stop by on my way home.",
+     "zh": "萨姆。我下班回家路上去拿。",
+     "chunks": [
+      "on my way home"
+     ],
+     "start": 18.88,
+     "end": 21.49,
+     "s": [
+      36.65,
+      42.47
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep51",
+   "series": 9,
+   "title": "包裹送错门",
+   "titleEn": "A Package Next Door",
+   "level": "A2-B1",
+   "roles": [
+    "邻居",
+    "你"
+   ],
+   "audio": "audio/ep51.m4a",
+   "audioShadow": "audio/ep51_s.m4a",
+   "duration": 23.54,
+   "durationShadow": 46.66,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Hi. Does this box belong to you? It's got your name on it.",
+     "zh": "你好，这箱子是你的吗？上面写着你的名字。",
+     "chunks": [
+      "belong to you"
+     ],
+     "start": 0.0,
+     "end": 3.41,
+     "s": [
+      0.0,
+      7.48
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Oh, that's mine! The photo showed a blue door, and ours is red.",
+     "zh": "哦，是我的！照片里是蓝门，我们家是红门。",
+     "chunks": [
+      "that's mine"
+     ],
+     "start": 4.26,
+     "end": 8.74,
+     "s": [
+      8.33,
+      17.99
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Easy mistake. We're both number twelve, just on different streets.",
+     "zh": "容易弄错。我们都是十二号，只是街名不同。",
+     "chunks": [
+      "easy mistake"
+     ],
+     "start": 9.59,
+     "end": 13.43,
+     "s": [
+      18.84,
+      27.19
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Thanks for bringing it over. Was it heavy?",
+     "zh": "谢谢你送过来。沉不沉？",
+     "chunks": [
+      "bringing it over"
+     ],
+     "start": 14.28,
+     "end": 17.12,
+     "s": [
+      28.04,
+      34.34
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Only a little. What did you order, rocks?",
+     "zh": "有点儿。你买的什么，石头吗？",
+     "chunks": [
+      "what did you order"
+     ],
+     "start": 17.97,
+     "end": 20.21,
+     "s": [
+      35.19,
+      40.26
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Books. I guess that's almost the same thing.",
+     "zh": "书。论重量那还真差不多。",
+     "chunks": [
+      "almost the same thing"
+     ],
+     "start": 21.06,
+     "end": 23.54,
+     "s": [
+      41.11,
+      46.67
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep52",
+   "series": 9,
+   "title": "换乘还是等直达",
+   "titleEn": "Is There a Faster Train?",
+   "level": "A2-B1",
+   "roles": [
+    "车站工作人员",
+    "你"
+   ],
+   "audio": "audio/ep52.m4a",
+   "audioShadow": "audio/ep52_s.m4a",
+   "duration": 24.62,
+   "durationShadow": 48.48,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Where are you headed?",
+     "zh": "你要去哪儿？",
+     "chunks": [
+      "where are you headed"
+     ],
+     "start": 0.0,
+     "end": 1.13,
+     "s": [
+      0.0,
+      2.8
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Downtown. The board says the next direct train is in forty minutes.",
+     "zh": "市中心。屏幕上写着，下一趟直达车还要等四十分钟。",
+     "chunks": [
+      "the next direct train"
+     ],
+     "start": 1.98,
+     "end": 6.5,
+     "s": [
+      3.65,
+      13.4
+     ]
+    },
+    {
+     "who": 0,
+     "en": "You could take this one and change at Park Street.",
+     "zh": "可以坐这班，在公园街换车。",
+     "chunks": [
+      "change at"
+     ],
+     "start": 7.35,
+     "end": 9.98,
+     "s": [
+      14.25,
+      20.11
+     ]
+    },
+    {
+     "who": 1,
+     "en": "How much time would that save me?",
+     "zh": "那样能省多少时间？",
+     "chunks": [
+      "how much time would that save"
+     ],
+     "start": 10.83,
+     "end": 13.02,
+     "s": [
+      20.96,
+      25.94
+     ]
+    },
+    {
+     "who": 0,
+     "en": "About twenty minutes, if you make the connection.",
+     "zh": "大概二十分钟，前提是能赶上换乘那班车。",
+     "chunks": [
+      "make the connection"
+     ],
+     "start": 13.87,
+     "end": 16.43,
+     "s": [
+      26.79,
+      32.52
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I'll give it a try. Which side do I get off on?",
+     "zh": "那我试试。在公园街从哪边下？",
+     "chunks": [
+      "which side"
+     ],
+     "start": 17.28,
+     "end": 20.68,
+     "s": [
+      33.37,
+      40.8
+     ]
+    },
+    {
+     "who": 0,
+     "en": "The left. Your next train leaves from the same platform.",
+     "zh": "左边。下一班车就在同一个站台发车。",
+     "chunks": [
+      "the same platform"
+     ],
+     "start": 21.53,
+     "end": 24.62,
+     "s": [
+      41.65,
+      48.48
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep53",
+   "series": 9,
+   "title": "洗衣机里的衣服是谁的",
+   "titleEn": "Laundry Day",
+   "level": "A2-B1",
+   "roles": [
+    "邻居",
+    "你"
+   ],
+   "audio": "audio/ep53.m4a",
+   "audioShadow": "audio/ep53_s.m4a",
+   "duration": 21.42,
+   "durationShadow": 42.34,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Is that your laundry in the washer?",
+     "zh": "洗衣机里的衣服是你的吗？",
+     "chunks": [
+      "in the washer"
+     ],
+     "start": 0.0,
+     "end": 1.92,
+     "s": [
+      0.0,
+      4.42
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Oh no, did the cycle finish already?",
+     "zh": "哎呀，已经洗完了吗？",
+     "chunks": [
+      "did the cycle finish"
+     ],
+     "start": 2.77,
+     "end": 5.5,
+     "s": [
+      5.27,
+      11.34
+     ]
+    },
+    {
+     "who": 0,
+     "en": "A few minutes ago. No rush. I've still got to sort my clothes.",
+     "zh": "几分钟前洗完的。不急，我还得给衣服分类。",
+     "chunks": [
+      "no rush"
+     ],
+     "start": 6.35,
+     "end": 10.21,
+     "s": [
+      12.19,
+      20.59
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I'll grab a basket. Is either dryer free?",
+     "zh": "我去拿个篮子。两台烘干机有空的吗？",
+     "chunks": [
+      "is either dryer free"
+     ],
+     "start": 11.06,
+     "end": 14.09,
+     "s": [
+      21.44,
+      28.13
+     ]
+    },
+    {
+     "who": 0,
+     "en": "The one on the right is. The left one takes forever.",
+     "zh": "右边那台空着。左边那台烘起来特别慢。",
+     "chunks": [
+      "takes forever"
+     ],
+     "start": 14.94,
+     "end": 17.8,
+     "s": [
+      28.98,
+      35.32
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Good to know. The washer's all yours now.",
+     "zh": "知道了，多谢。洗衣机现在归你用了。",
+     "chunks": [
+      "all yours now"
+     ],
+     "start": 18.65,
+     "end": 21.42,
+     "s": [
+      36.17,
+      42.34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep54",
+   "series": 9,
+   "title": "结账时把账分清",
+   "titleEn": "Splitting the Check",
+   "level": "A2-B1",
+   "roles": [
+    "朋友",
+    "你"
+   ],
+   "audio": "audio/ep54.m4a",
+   "audioShadow": "audio/ep54_s.m4a",
+   "duration": 20.68,
+   "durationShadow": 40.8,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Want to split it down the middle?",
+     "zh": "要不我们平摊？",
+     "chunks": [
+      "split it down the middle"
+     ],
+     "start": 0.0,
+     "end": 1.51,
+     "s": [
+      0.0,
+      3.59
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I had the extra drink. Let me cover that first.",
+     "zh": "我多喝了一杯。那杯我先自己付。",
+     "chunks": [
+      "let me cover that"
+     ],
+     "start": 2.36,
+     "end": 5.71,
+     "s": [
+      4.44,
+      11.78
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Fair enough. The drinks are listed at the bottom.",
+     "zh": "也行。饮料列在最下面。",
+     "chunks": [
+      "at the bottom"
+     ],
+     "start": 6.56,
+     "end": 9.23,
+     "s": [
+      12.63,
+      18.58
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Hang on, there are three teas here. We only had two.",
+     "zh": "等等，上面写了三杯茶。我们只喝了两杯。",
+     "chunks": [
+      "we only had two"
+     ],
+     "start": 10.08,
+     "end": 13.45,
+     "s": [
+      19.43,
+      26.82
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Good catch. I'll ask them to take one off.",
+     "zh": "幸亏你看到了。我请他们减掉一杯。",
+     "chunks": [
+      "take one off"
+     ],
+     "start": 14.3,
+     "end": 16.71,
+     "s": [
+      27.67,
+      33.09
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Then we can split the food. That keeps it simple.",
+     "zh": "然后我们平摊菜钱，这样好算。",
+     "chunks": [
+      "split the food"
+     ],
+     "start": 17.56,
+     "end": 20.68,
+     "s": [
+      33.94,
+      40.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep55",
+   "series": 9,
+   "title": "酒店少订了一晚",
+   "titleEn": "One Night Short",
+   "level": "A2-B1",
+   "roles": [
+    "前台",
+    "你"
+   ],
+   "audio": "audio/ep55.m4a",
+   "audioShadow": "audio/ep55_s.m4a",
+   "duration": 21.62,
+   "durationShadow": 42.73,
+   "lines": [
+    {
+     "who": 0,
+     "en": "I've got you here for two nights, checking out Sunday.",
+     "zh": "您订了两晚，周日退房。",
+     "chunks": [
+      "checking out Sunday"
+     ],
+     "start": 0.0,
+     "end": 2.71,
+     "s": [
+      0.0,
+      6.03
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Sunday? I thought I booked through Sunday night.",
+     "zh": "周日？我以为订到周日晚上了。",
+     "chunks": [
+      "through Sunday night"
+     ],
+     "start": 3.56,
+     "end": 6.18,
+     "s": [
+      6.88,
+      12.74
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Your email says Friday and Saturday. Would you like to add a night?",
+     "zh": "您的邮件上写的是周五和周六。您想加一晚吗？",
+     "chunks": [
+      "add a night"
+     ],
+     "start": 7.03,
+     "end": 10.77,
+     "s": [
+      13.59,
+      21.73
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Yes, please. Would I have to switch rooms?",
+     "zh": "是的，麻烦了。我得换房间吗？",
+     "chunks": [
+      "switch rooms"
+     ],
+     "start": 11.62,
+     "end": 14.48,
+     "s": [
+      22.58,
+      28.92
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Let me check. You're fine to stay in the same room.",
+     "zh": "我查一下。您可以继续住这间。",
+     "chunks": [
+      "stay in the same room"
+     ],
+     "start": 15.33,
+     "end": 18.1,
+     "s": [
+      29.77,
+      35.93
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Great. Could you send me the new dates in writing?",
+     "zh": "太好了。能把更新后的日期发给我一份吗？",
+     "chunks": [
+      "in writing"
+     ],
+     "start": 18.95,
+     "end": 21.62,
+     "s": [
+      36.78,
+      42.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep56",
+   "series": 9,
+   "title": "跟房东约上门维修",
+   "titleEn": "A Leak Under the Sink",
+   "level": "A2-B1",
+   "roles": [
+    "房东",
+    "你"
+   ],
+   "audio": "audio/ep56.m4a",
+   "audioShadow": "audio/ep56_s.m4a",
+   "duration": 23.58,
+   "durationShadow": 46.75,
+   "lines": [
+    {
+     "who": 0,
+     "en": "You mentioned a leak. Where exactly is it?",
+     "zh": "你说有地方漏水，具体是哪儿？",
+     "chunks": [
+      "where exactly"
+     ],
+     "start": 0.0,
+     "end": 2.41,
+     "s": [
+      0.0,
+      5.42
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Under the kitchen sink. It drips when I run the tap.",
+     "zh": "厨房水槽下面。我一开水龙头它就滴水。",
+     "chunks": [
+      "under the kitchen sink"
+     ],
+     "start": 3.26,
+     "end": 6.72,
+     "s": [
+      6.27,
+      13.84
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Could I send someone over tomorrow morning?",
+     "zh": "我明早派人过去行吗？",
+     "chunks": [
+      "send someone over"
+     ],
+     "start": 7.57,
+     "end": 9.96,
+     "s": [
+      14.69,
+      20.06
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I leave for work at eight. Is there an afternoon opening?",
+     "zh": "我八点就出门上班了。下午还有空档吗？",
+     "chunks": [
+      "an afternoon opening"
+     ],
+     "start": 10.81,
+     "end": 14.8,
+     "s": [
+      20.91,
+      29.57
+     ]
+    },
+    {
+     "who": 0,
+     "en": "How about four? The plumber can call before coming up.",
+     "zh": "四点怎么样？师傅上楼前可以先打电话。",
+     "chunks": [
+      "before coming up"
+     ],
+     "start": 15.65,
+     "end": 18.76,
+     "s": [
+      30.42,
+      37.29
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Four works. I'll clear out the cabinet so it's easy to reach.",
+     "zh": "四点行。我把柜子腾出来，师傅就好伸手了。",
+     "chunks": [
+      "clear out the cabinet"
+     ],
+     "start": 19.61,
+     "end": 23.58,
+     "s": [
+      38.14,
+      46.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep57",
+   "series": 9,
+   "title": "取蛋糕时核对名字",
+   "titleEn": "Picking Up a Cake",
+   "level": "A2-B1",
+   "roles": [
+    "店员",
+    "你"
+   ],
+   "audio": "audio/ep57.m4a",
+   "audioShadow": "audio/ep57_s.m4a",
+   "duration": 22.43,
+   "durationShadow": 44.39,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Picking up an order?",
+     "zh": "来取预订的东西吗？",
+     "chunks": [
+      "picking up an order"
+     ],
+     "start": 0.0,
+     "end": 1.22,
+     "s": [
+      0.0,
+      2.97
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Yes, a birthday cake under Lee. Could I see it before you close the box?",
+     "zh": "对，姓李订的生日蛋糕。您盖上盒子前我能看一眼吗？",
+     "chunks": [
+      "under Lee"
+     ],
+     "start": 2.07,
+     "end": 6.78,
+     "s": [
+      3.82,
+      13.97
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Of course. Chocolate with strawberries, right?",
+     "zh": "当然。巧克力蛋糕配草莓，对吧？",
+     "chunks": [
+      "with strawberries"
+     ],
+     "start": 7.63,
+     "end": 10.04,
+     "s": [
+      14.82,
+      20.24
+     ]
+    },
+    {
+     "who": 1,
+     "en": "That's right. The name should be Maya. This says Mia.",
+     "zh": "对。名字应该是玛雅，上面写的是米娅。",
+     "chunks": [
+      "the name should be"
+     ],
+     "start": 10.89,
+     "end": 13.88,
+     "s": [
+      21.09,
+      27.69
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Thanks for checking. Give me five minutes to fix the lettering.",
+     "zh": "谢谢你核对。给我五分钟，我把字改一下。",
+     "chunks": [
+      "give me five minutes"
+     ],
+     "start": 14.73,
+     "end": 18.18,
+     "s": [
+      28.54,
+      36.11
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Sure. I'll wait here. Her name's her favorite part.",
+     "zh": "好，我在这儿等。她最喜欢看的就是自己的名字。",
+     "chunks": [
+      "I'll wait here"
+     ],
+     "start": 19.03,
+     "end": 22.43,
+     "s": [
+      36.96,
+      44.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep58",
+   "series": 9,
+   "title": "借的书还想再看几天",
+   "titleEn": "Can I Renew It?",
+   "level": "A2-B1",
+   "roles": [
+    "图书管理员",
+    "你"
+   ],
+   "audio": "audio/ep58.m4a",
+   "audioShadow": "audio/ep58_s.m4a",
+   "duration": 23.92,
+   "durationShadow": 47.45,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Did you find everything you needed?",
+     "zh": "要找的都找到了吗？",
+     "chunks": [
+      "everything you needed"
+     ],
+     "start": 0.0,
+     "end": 1.98,
+     "s": [
+      0.0,
+      4.55
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Actually, can I keep this book a little longer? I'm halfway through.",
+     "zh": "其实我想问，这本书能多借几天吗？我才看到一半。",
+     "chunks": [
+      "I'm halfway through"
+     ],
+     "start": 2.83,
+     "end": 6.97,
+     "s": [
+      5.4,
+      14.36
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Usually, yes. Let me see if anyone's waiting for it.",
+     "zh": "一般可以。我看看有没有人在等。",
+     "chunks": [
+      "waiting for it"
+     ],
+     "start": 7.82,
+     "end": 11.02,
+     "s": [
+      15.21,
+      22.25
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I can bring it back Friday if someone needs it.",
+     "zh": "要是有人需要，我周五就能还。",
+     "chunks": [
+      "bring it back"
+     ],
+     "start": 11.87,
+     "end": 14.8,
+     "s": [
+      23.1,
+      29.57
+     ]
+    },
+    {
+     "who": 0,
+     "en": "You're in luck. Nobody's on the list. It's yours for another two weeks.",
+     "zh": "你运气不错，没人排队。你还能再借两周。",
+     "chunks": [
+      "for another two weeks"
+     ],
+     "start": 15.65,
+     "end": 19.87,
+     "s": [
+      30.42,
+      39.56
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Thanks. Maybe now I'll find out who took the painting.",
+     "zh": "谢谢。这下我大概能看到是谁把画拿走了。",
+     "chunks": [
+      "find out who"
+     ],
+     "start": 20.72,
+     "end": 23.92,
+     "s": [
+      40.41,
+      47.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep59",
+   "series": 10,
+   "title": "交班时问清还剩什么",
+   "titleEn": "Taking Over a Shift",
+   "level": "B1-B2",
+   "roles": [
+    "上一班同事",
+    "你"
+   ],
+   "audio": "audio/ep59.m4a",
+   "audioShadow": "audio/ep59_s.m4a",
+   "duration": 26.39,
+   "durationShadow": 52.11,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Before I head out, there's one order still waiting.",
+     "zh": "我走之前跟你说一声，还有一单在等。",
+     "chunks": [
+      "before I head out"
+     ],
+     "start": 0.0,
+     "end": 2.67,
+     "s": [
+      0.0,
+      5.95
+     ]
+    },
+    {
+     "who": 1,
+     "en": "The boxes by the door? I thought those were ready.",
+     "zh": "门边那几箱吗？我以为都备好了。",
+     "chunks": [
+      "I thought those were ready"
+     ],
+     "start": 3.52,
+     "end": 6.76,
+     "s": [
+      6.8,
+      13.92
+     ]
+    },
+    {
+     "who": 0,
+     "en": "They're packed. We just need someone to sign for them.",
+     "zh": "装好了，还需要有人签收。",
+     "chunks": [
+      "sign for them"
+     ],
+     "start": 7.61,
+     "end": 10.34,
+     "s": [
+      14.77,
+      20.85
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Got it. If the driver shows up, where's the paperwork?",
+     "zh": "明白。司机来了的话，单子在哪儿？",
+     "chunks": [
+      "if the driver shows up"
+     ],
+     "start": 11.19,
+     "end": 14.71,
+     "s": [
+      21.7,
+      29.4
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Under the phone. Keep the yellow copy and give him the white one.",
+     "zh": "在电话下面。黄色那联留下，白色那联给他。",
+     "chunks": [
+      "keep the yellow copy"
+     ],
+     "start": 15.56,
+     "end": 19.29,
+     "s": [
+      30.25,
+      38.38
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Yellow stays here. Anything else before you go?",
+     "zh": "黄的留下。你走之前还有别的要交代吗？",
+     "chunks": [
+      "anything else before you go"
+     ],
+     "start": 20.14,
+     "end": 23.39,
+     "s": [
+      39.23,
+      46.36
+     ]
+    },
+    {
+     "who": 0,
+     "en": "That's it. Coffee's fresh, by the way.",
+     "zh": "就这些。对了，咖啡是刚煮的。",
+     "chunks": [
+      "by the way"
+     ],
+     "start": 24.24,
+     "end": 26.39,
+     "s": [
+      47.21,
+      52.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep60",
+   "series": 10,
+   "title": "两件急事先做哪件",
+   "titleEn": "Which Comes First?",
+   "level": "B1-B2",
+   "roles": [
+    "主管",
+    "你"
+   ],
+   "audio": "audio/ep60.m4a",
+   "audioShadow": "audio/ep60_s.m4a",
+   "duration": 24.86,
+   "durationShadow": 49.38,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Any chance you could finish the price list this morning?",
+     "zh": "你今天上午能把价目表弄完吗？",
+     "chunks": [
+      "any chance you could"
+     ],
+     "start": 0.0,
+     "end": 2.77,
+     "s": [
+      0.0,
+      6.17
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I can, if the slides can wait. Which one do you need first?",
+     "zh": "可以，如果幻灯片能稍微放一放的话。你先要哪个？",
+     "chunks": [
+      "which one do you need first"
+     ],
+     "start": 3.62,
+     "end": 7.83,
+     "s": [
+      7.02,
+      16.11
+     ]
+    },
+    {
+     "who": 0,
+     "en": "The slides. We need them for the call at eleven.",
+     "zh": "幻灯片。十一点开电话会要用。",
+     "chunks": [
+      "for the call"
+     ],
+     "start": 8.68,
+     "end": 11.41,
+     "s": [
+      16.96,
+      23.04
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Okay. If I send those by ten, can the price list wait until two?",
+     "zh": "行。如果十点前把幻灯片发你，价目表能等到两点吗？",
+     "chunks": [
+      "can the price list wait"
+     ],
+     "start": 12.26,
+     "end": 17.01,
+     "s": [
+      23.89,
+      34.12
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Two works. Send me the prices before you spend time on the layout.",
+     "zh": "两点可以。你花时间排版之前，先把价格发我。",
+     "chunks": [
+      "before you spend time on"
+     ],
+     "start": 17.86,
+     "end": 21.47,
+     "s": [
+      34.97,
+      42.84
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Will do. I'll get the numbers right first.",
+     "zh": "好。我先把数字核对好。",
+     "chunks": [
+      "get the numbers right"
+     ],
+     "start": 22.32,
+     "end": 24.86,
+     "s": [
+      43.69,
+      49.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep61",
+   "series": 10,
+   "title": "请同事示范，再自己试一遍",
+   "titleEn": "Show Me Once",
+   "level": "B1-B2",
+   "roles": [
+    "同事",
+    "你"
+   ],
+   "audio": "audio/ep61.m4a",
+   "audioShadow": "audio/ep61_s.m4a",
+   "duration": 23.11,
+   "durationShadow": 45.79,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Want me to walk you through the label printer?",
+     "zh": "要不要我带你操作一遍标签打印机？",
+     "chunks": [
+      "walk you through"
+     ],
+     "start": 0.0,
+     "end": 2.22,
+     "s": [
+      0.0,
+      5.03
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Please. I keep getting two labels for every box.",
+     "zh": "好。我每个箱子总会打出两张标签。",
+     "chunks": [
+      "I keep getting"
+     ],
+     "start": 3.07,
+     "end": 6.35,
+     "s": [
+      5.88,
+      13.09
+     ]
+    },
+    {
+     "who": 0,
+     "en": "See this little number? Change it to one before you hit print.",
+     "zh": "看到这个小数字了吗？按打印前把它改成一。",
+     "chunks": [
+      "before you hit print"
+     ],
+     "start": 7.2,
+     "end": 10.45,
+     "s": [
+      13.94,
+      21.07
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Ah, I was changing the box number. Let me try the next one.",
+     "zh": "哦，我一直在改箱子编号。下一张让我试试。",
+     "chunks": [
+      "let me try"
+     ],
+     "start": 11.3,
+     "end": 15.41,
+     "s": [
+      21.92,
+      30.84
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Go for it. There you go, just one label this time.",
+     "zh": "试吧。你看，这次就一张了。",
+     "chunks": [
+      "there you go"
+     ],
+     "start": 16.26,
+     "end": 19.36,
+     "s": [
+      31.69,
+      38.51
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Great. I'll stick a note here until I remember.",
+     "zh": "太好了。我在这里贴张便条，直到记牢为止。",
+     "chunks": [
+      "stick a note here"
+     ],
+     "start": 20.21,
+     "end": 23.11,
+     "s": [
+      39.36,
+      45.79
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep62",
+   "series": 10,
+   "title": "群消息里的附件没发出来",
+   "titleEn": "A Missing File",
+   "level": "B1-B2",
+   "roles": [
+    "同事",
+    "你"
+   ],
+   "audio": "audio/ep62.m4a",
+   "audioShadow": "audio/ep62_s.m4a",
+   "duration": 24.15,
+   "durationShadow": 47.93,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Did you get a chance to look at my figures?",
+     "zh": "你有空看我发的数字了吗？",
+     "chunks": [
+      "get a chance to"
+     ],
+     "start": 0.0,
+     "end": 2.22,
+     "s": [
+      0.0,
+      5.03
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I saw your message, but I couldn't find the attachment.",
+     "zh": "消息看到了，不过我没找到附件。",
+     "chunks": [
+      "couldn't find the attachment"
+     ],
+     "start": 3.07,
+     "end": 6.5,
+     "s": [
+      5.88,
+      13.4
+     ]
+    },
+    {
+     "who": 0,
+     "en": "That's odd. I can see it on my screen.",
+     "zh": "怪了，我屏幕上能看到。",
+     "chunks": [
+      "on my screen"
+     ],
+     "start": 7.35,
+     "end": 9.61,
+     "s": [
+      14.25,
+      19.37
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I see a file name. When I click it, it asks me to request access.",
+     "zh": "我能看到文件名。点开就提示我申请权限。",
+     "chunks": [
+      "request access"
+     ],
+     "start": 10.46,
+     "end": 15.37,
+     "s": [
+      20.22,
+      30.75
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Ah, my mistake. Try it now. I changed who can open it.",
+     "zh": "啊，是我的问题。现在试试，我改了访问权限。",
+     "chunks": [
+      "try it now"
+     ],
+     "start": 16.22,
+     "end": 19.83,
+     "s": [
+      31.6,
+      39.47
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I'm in. I'll start with the figures on the last page.",
+     "zh": "打开了。我先看最后一页的数字。",
+     "chunks": [
+      "I'll start with"
+     ],
+     "start": 20.68,
+     "end": 24.15,
+     "s": [
+      40.32,
+      47.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep63",
+   "series": 10,
+   "title": "开工前确认交付标准",
+   "titleEn": "What Does Done Look Like?",
+   "level": "B1-B2",
+   "roles": [
+    "项目搭档",
+    "你"
+   ],
+   "audio": "audio/ep63.m4a",
+   "audioShadow": "audio/ep63_s.m4a",
+   "duration": 27.72,
+   "durationShadow": 55.24,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Could you put together a list of places for our team lunch?",
+     "zh": "你能整理几个适合团队聚餐的地方吗？",
+     "chunks": [
+      "put together a list"
+     ],
+     "start": 0.0,
+     "end": 3.14,
+     "s": [
+      0.0,
+      6.91
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Sure. Are you looking for a few names or a full comparison?",
+     "zh": "可以。你只想要几个名字，还是想要详细对比？",
+     "chunks": [
+      "are you looking for"
+     ],
+     "start": 3.99,
+     "end": 7.53,
+     "s": [
+      7.76,
+      15.5
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Three places would be plenty. We just need to know the cost and the walk.",
+     "zh": "三家就够。只要知道价格和走过去要多久。",
+     "chunks": [
+      "would be plenty"
+     ],
+     "start": 8.38,
+     "end": 12.6,
+     "s": [
+      16.35,
+      25.49
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Should I check whether they take bookings for eight?",
+     "zh": "要问问他们接不接受八个人预订吗？",
+     "chunks": [
+      "take bookings for eight"
+     ],
+     "start": 13.45,
+     "end": 16.16,
+     "s": [
+      26.34,
+      32.37
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Yes, good point. A great place is no use if we can't get a table.",
+     "zh": "对，提醒得好。要是没位子，餐厅再好也没用。",
+     "chunks": [
+      "get a table"
+     ],
+     "start": 17.01,
+     "end": 21.19,
+     "s": [
+      33.22,
+      42.27
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Three options, price, walking time, and space for eight. I'll send that before lunch.",
+     "zh": "三家备选，价格、步行时间、能否坐八人。午饭前发给你。",
+     "chunks": [
+      "space for eight"
+     ],
+     "start": 22.04,
+     "end": 27.72,
+     "s": [
+      43.12,
+      55.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep64",
+   "series": 10,
+   "title": "换班时把条件讲清",
+   "titleEn": "Trading Shifts",
+   "level": "B1-B2",
+   "roles": [
+    "同事",
+    "你"
+   ],
+   "audio": "audio/ep64.m4a",
+   "audioShadow": "audio/ep64_s.m4a",
+   "duration": 25.88,
+   "durationShadow": 51.48,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Could you take my Friday evening shift? My sister's coming to town.",
+     "zh": "你能替我上周五的晚班吗？我妹妹要来。",
+     "chunks": [
+      "take my Friday evening shift"
+     ],
+     "start": 0.0,
+     "end": 4.12,
+     "s": [
+      0.0,
+      8.92
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I could cover the first half. I need to leave by eight.",
+     "zh": "前半段我可以顶上，八点前我得走。",
+     "chunks": [
+      "cover the first half"
+     ],
+     "start": 4.97,
+     "end": 8.64,
+     "s": [
+      9.77,
+      17.77
+     ]
+    },
+    {
+     "who": 0,
+     "en": "That might work. I could come in for the last two hours.",
+     "zh": "那可能行，我可以来上最后两个小时。",
+     "chunks": [
+      "come in for"
+     ],
+     "start": 9.49,
+     "end": 12.39,
+     "s": [
+      18.62,
+      25.05
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Would you take my early shift on Monday in return?",
+     "zh": "作为交换，你能上我周一的早班吗？",
+     "chunks": [
+      "in return"
+     ],
+     "start": 13.24,
+     "end": 16.57,
+     "s": [
+      25.9,
+      33.2
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Deal. Let's clear it with the manager before we change anything.",
+     "zh": "成交。咱们改之前先让经理点个头。",
+     "chunks": [
+      "clear it with the manager"
+     ],
+     "start": 17.42,
+     "end": 20.91,
+     "s": [
+      34.05,
+      41.71
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I'll send her the times so she can see exactly what we're swapping.",
+     "zh": "我把时间发给她，这样她能看清我们怎么换。",
+     "chunks": [
+      "send her the times"
+     ],
+     "start": 21.76,
+     "end": 25.88,
+     "s": [
+      42.56,
+      51.48
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep65",
+   "series": 10,
+   "title": "私下提醒同事一个小错误",
+   "titleEn": "Catching a Small Error",
+   "level": "B1-B2",
+   "roles": [
+    "同事",
+    "你"
+   ],
+   "audio": "audio/ep65.m4a",
+   "audioShadow": "audio/ep65_s.m4a",
+   "duration": 25.43,
+   "durationShadow": 50.56,
+   "lines": [
+    {
+     "who": 0,
+     "en": "What do you think? Is the poster ready to print?",
+     "zh": "你觉得怎么样？海报能拿去印了吗？",
+     "chunks": [
+      "ready to print"
+     ],
+     "start": 0.0,
+     "end": 2.56,
+     "s": [
+      0.0,
+      5.73
+     ]
+    },
+    {
+     "who": 1,
+     "en": "It looks good. Can we double-check the date at the bottom?",
+     "zh": "看着挺好。咱们能再核对一下底部的日期吗？",
+     "chunks": [
+      "double-check the date"
+     ],
+     "start": 3.41,
+     "end": 6.8,
+     "s": [
+      6.58,
+      14.01
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Oh, it says June ninth. That's last year's date.",
+     "zh": "哎，写的是六月九日。那是去年的日期。",
+     "chunks": [
+      "last year's date"
+     ],
+     "start": 7.65,
+     "end": 10.55,
+     "s": [
+      14.86,
+      21.29
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I only noticed because my birthday's on the tenth, the day of the event.",
+     "zh": "我能看出来，是因为活动当天正好是十号，我的生日。",
+     "chunks": [
+      "the day of the event"
+     ],
+     "start": 11.4,
+     "end": 15.97,
+     "s": [
+      22.14,
+      31.98
+     ]
+    },
+    {
+     "who": 0,
+     "en": "You just saved me from printing two hundred wrong posters.",
+     "zh": "多亏你，我差点就印出两百张错的海报。",
+     "chunks": [
+      "saved me from"
+     ],
+     "start": 16.82,
+     "end": 19.81,
+     "s": [
+      32.83,
+      39.43
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Glad we caught it. And now you've got no excuse to forget my birthday.",
+     "zh": "幸亏发现了。这下你可没理由忘记我生日了。",
+     "chunks": [
+      "glad we caught it"
+     ],
+     "start": 20.66,
+     "end": 25.43,
+     "s": [
+      40.28,
+      50.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep66",
+   "series": 10,
+   "title": "用三句话报进度",
+   "titleEn": "Three Lines of Progress",
+   "level": "B1-B2",
+   "roles": [
+    "主管",
+    "你"
+   ],
+   "audio": "audio/ep66.m4a",
+   "audioShadow": "audio/ep66_s.m4a",
+   "duration": 23.49,
+   "durationShadow": 46.58,
+   "lines": [
+    {
+     "who": 0,
+     "en": "How are we doing on the customer guide?",
+     "zh": "客户指南做得怎么样了？",
+     "chunks": [
+      "how are we doing on"
+     ],
+     "start": 0.0,
+     "end": 2.07,
+     "s": [
+      0.0,
+      4.72
+     ]
+    },
+    {
+     "who": 1,
+     "en": "The first draft is done. I'm waiting on two photos from the store.",
+     "zh": "初稿完了，在等门店发两张照片。",
+     "chunks": [
+      "I'm waiting on"
+     ],
+     "start": 2.92,
+     "end": 7.21,
+     "s": [
+      5.57,
+      14.84
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Do we need those before anyone can review the text?",
+     "zh": "是不是得等照片到了，才能让人审核文字？",
+     "chunks": [
+      "review the text"
+     ],
+     "start": 8.06,
+     "end": 10.81,
+     "s": [
+      15.69,
+      21.81
+     ]
+    },
+    {
+     "who": 1,
+     "en": "No, I can send the text today and add the photos later.",
+     "zh": "不用。我今天可以先发文字，照片之后再加。",
+     "chunks": [
+      "add the photos later"
+     ],
+     "start": 11.66,
+     "end": 15.37,
+     "s": [
+      22.66,
+      30.75
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Let's do that. Flag the spots where the photos will go.",
+     "zh": "就这么办。把打算放照片的位置标出来。",
+     "chunks": [
+      "flag the spots"
+     ],
+     "start": 16.22,
+     "end": 19.46,
+     "s": [
+      31.6,
+      38.73
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Will do. You'll have the draft in your inbox by three.",
+     "zh": "好。三点前你就能在收件箱里看到初稿。",
+     "chunks": [
+      "in your inbox by three"
+     ],
+     "start": 20.31,
+     "end": 23.49,
+     "s": [
+      39.58,
+      46.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep67",
+   "series": 10,
+   "title": "接起同事没接完的电话",
+   "titleEn": "A Customer Calls Back",
+   "level": "B1-B2",
+   "roles": [
+    "顾客",
+    "你"
+   ],
+   "audio": "audio/ep67.m4a",
+   "audioShadow": "audio/ep67_s.m4a",
+   "duration": 30.89,
+   "durationShadow": 61.33,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Hi, I just spoke to someone about a delivery. We got cut off.",
+     "zh": "你好，我刚在问送货的事，电话断了。",
+     "chunks": [
+      "we got cut off"
+     ],
+     "start": 0.0,
+     "end": 3.71,
+     "s": [
+      0.0,
+      8.09
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I can pick up where you left off. Do you have the order number handy?",
+     "zh": "我可以接着帮您处理。订单号在手边吗？",
+     "chunks": [
+      "pick up where you left off"
+     ],
+     "start": 4.56,
+     "end": 8.7,
+     "s": [
+      8.94,
+      17.9
+     ]
+    },
+    {
+     "who": 0,
+     "en": "It's on my other phone. Could you look it up by name instead?",
+     "zh": "订单号在另一部手机上。能用名字查吗？",
+     "chunks": [
+      "look it up by name"
+     ],
+     "start": 9.55,
+     "end": 12.84,
+     "s": [
+      18.75,
+      25.97
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Sure. I've found it. Were you calling about the delivery time?",
+     "zh": "可以。找到了。您是来问送达时间的吗？",
+     "chunks": [
+      "were you calling about"
+     ],
+     "start": 13.69,
+     "end": 17.42,
+     "s": [
+      26.82,
+      34.95
+     ]
+    },
+    {
+     "who": 0,
+     "en": "The time is fine. I need to change the door they bring it to.",
+     "zh": "时间没问题。我想改一下他们把货送到哪个门。",
+     "chunks": [
+      "the time is fine"
+     ],
+     "start": 18.27,
+     "end": 21.77,
+     "s": [
+      35.8,
+      43.45
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Okay, I'll add a note for the driver. Which entrance should they use?",
+     "zh": "行，我给司机加个备注。要从哪个入口进？",
+     "chunks": [
+      "add a note"
+     ],
+     "start": 22.62,
+     "end": 26.86,
+     "s": [
+      44.3,
+      53.49
+     ]
+    },
+    {
+     "who": 0,
+     "en": "The side door on Oak Street. Thanks for sticking with me.",
+     "zh": "橡树街上的侧门。谢谢你耐心帮我处理。",
+     "chunks": [
+      "thanks for sticking with me"
+     ],
+     "start": 27.71,
+     "end": 30.89,
+     "s": [
+      54.34,
+      61.33
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep68",
+   "series": 10,
+   "title": "同事正忙，怎么开口请教",
+   "titleEn": "A Quieter Way to Ask",
+   "level": "B1-B2",
+   "roles": [
+    "同事",
+    "你"
+   ],
+   "audio": "audio/ep68.m4a",
+   "audioShadow": "audio/ep68_s.m4a",
+   "duration": 24.41,
+   "durationShadow": 48.46,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Hey, is this urgent? I'm in the middle of checking these totals.",
+     "zh": "嘿，是急事吗？我这会儿正在核对总数。",
+     "chunks": [
+      "in the middle of"
+     ],
+     "start": 0.0,
+     "end": 3.54,
+     "s": [
+      0.0,
+      7.74
+     ]
+    },
+    {
+     "who": 1,
+     "en": "It can wait. When would be a good time for a quick question?",
+     "zh": "可以等等。什么时候方便我问个小问题？",
+     "chunks": [
+      "when would be a good time"
+     ],
+     "start": 4.39,
+     "end": 8.12,
+     "s": [
+      8.59,
+      16.72
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Give me ten minutes. Is it about the new form?",
+     "zh": "给我十分钟。是新表格的事吗？",
+     "chunks": [
+      "give me ten minutes"
+     ],
+     "start": 8.97,
+     "end": 11.71,
+     "s": [
+      17.57,
+      23.65
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Yeah. I'll mark the part I'm stuck on so we can go straight to it.",
+     "zh": "对。我把卡住的地方标出来，到时可以直接看。",
+     "chunks": [
+      "the part I'm stuck on"
+     ],
+     "start": 12.56,
+     "end": 16.33,
+     "s": [
+      24.5,
+      32.72
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Perfect. Send it over and I'll come find you when I'm done.",
+     "zh": "好。发给我，我忙完就去找你。",
+     "chunks": [
+      "when I'm done"
+     ],
+     "start": 17.18,
+     "end": 20.4,
+     "s": [
+      33.57,
+      40.66
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Thanks. I'll work on the other sections in the meantime.",
+     "zh": "谢谢。这段时间我先做其他部分。",
+     "chunks": [
+      "in the meantime"
+     ],
+     "start": 21.25,
+     "end": 24.41,
+     "s": [
+      41.51,
+      48.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep69",
+   "series": 10,
+   "title": "会议超时，礼貌先离开",
+   "titleEn": "The Meeting Ran Over",
+   "level": "B1-B2",
+   "roles": [
+    "会议主持人",
+    "你"
+   ],
+   "audio": "audio/ep69.m4a",
+   "audioShadow": "audio/ep69_s.m4a",
+   "duration": 24.5,
+   "durationShadow": 48.63,
+   "lines": [
+    {
+     "who": 0,
+     "en": "There's one more item. Can everyone stay for another ten minutes?",
+     "zh": "还有一项。大家能再留十分钟吗？",
+     "chunks": [
+      "another ten minutes"
+     ],
+     "start": 0.0,
+     "end": 3.63,
+     "s": [
+      0.0,
+      7.91
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I've got a call at two, so I'll have to drop off in a minute.",
+     "zh": "我两点有个电话，所以马上就得退出会议。",
+     "chunks": [
+      "drop off in a minute"
+     ],
+     "start": 4.48,
+     "end": 8.27,
+     "s": [
+      8.76,
+      17.03
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Before you go, are you okay with the new date?",
+     "zh": "你走之前确认一下，新日期你可以吗？",
+     "chunks": [
+      "before you go"
+     ],
+     "start": 9.12,
+     "end": 11.62,
+     "s": [
+      17.88,
+      23.48
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Yes, Thursday works. Could someone send me the final numbers afterward?",
+     "zh": "可以，周四没问题。会后能有人把最终数字发我吗？",
+     "chunks": [
+      "the final numbers"
+     ],
+     "start": 12.47,
+     "end": 17.21,
+     "s": [
+      24.33,
+      34.51
+     ]
+    },
+    {
+     "who": 0,
+     "en": "I'll put them in the notes and tag you when they're ready.",
+     "zh": "我会写进会议记录，整理好就提醒你。",
+     "chunks": [
+      "put them in the notes"
+     ],
+     "start": 18.06,
+     "end": 20.87,
+     "s": [
+      35.36,
+      41.62
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Thanks. That's everything I need. Talk soon.",
+     "zh": "谢谢，我需要的就是这些。回头聊。",
+     "chunks": [
+      "that's everything I need"
+     ],
+     "start": 21.72,
+     "end": 24.5,
+     "s": [
+      42.47,
+      48.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep70",
+   "series": 10,
+   "title": "复盘时提出具体改法",
+   "titleEn": "What Would You Change?",
+   "level": "B1-B2",
+   "roles": [
+    "项目搭档",
+    "你"
+   ],
+   "audio": "audio/ep70.m4a",
+   "audioShadow": "audio/ep70_s.m4a",
+   "duration": 28.98,
+   "durationShadow": 57.82,
+   "lines": [
+    {
+     "who": 0,
+     "en": "If we ran that workshop again, what would you change?",
+     "zh": "如果再办一次那个工作坊，你会改哪里？",
+     "chunks": [
+      "what would you change"
+     ],
+     "start": 0.0,
+     "end": 2.77,
+     "s": [
+      0.0,
+      6.17
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I'd give people the example first. We spent ages explaining the rules.",
+     "zh": "我会先给大家看例子。上次光解释规则就花了好久。",
+     "chunks": [
+      "we spent ages"
+     ],
+     "start": 3.62,
+     "end": 8.7,
+     "s": [
+      7.02,
+      17.9
+     ]
+    },
+    {
+     "who": 0,
+     "en": "I noticed that too. Once people saw a finished one, they got going.",
+     "zh": "我也注意到了。大家一看到成品就会动手了。",
+     "chunks": [
+      "they got going"
+     ],
+     "start": 9.55,
+     "end": 13.54,
+     "s": [
+      18.75,
+      27.41
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Exactly. We could put one on each table before anyone arrives.",
+     "zh": "就是。我们可以在人来之前每桌摆一个。",
+     "chunks": [
+      "one on each table"
+     ],
+     "start": 14.39,
+     "end": 18.78,
+     "s": [
+      28.26,
+      37.75
+     ]
+    },
+    {
+     "who": 0,
+     "en": "What about the questions at the end? We barely had time for those.",
+     "zh": "最后的提问呢？那时几乎没时间了。",
+     "chunks": [
+      "we barely had time"
+     ],
+     "start": 19.63,
+     "end": 23.22,
+     "s": [
+      38.6,
+      46.43
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Let's save ten minutes for questions and try the example idea first.",
+     "zh": "我们留十分钟给提问，下次先试试摆样品。",
+     "chunks": [
+      "save ten minutes for"
+     ],
+     "start": 24.07,
+     "end": 28.98,
+     "s": [
+      47.28,
+      57.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep71",
+   "series": 11,
+   "title": "把“还行”聊下去",
+   "titleEn": "The Best Part of Your Day",
+   "level": "B1-B2",
+   "roles": [
+    "朋友",
+    "你"
+   ],
+   "audio": "audio/ep71.m4a",
+   "audioShadow": "audio/ep71_s.m4a",
+   "duration": 25.26,
+   "durationShadow": 50.21,
+   "lines": [
+    {
+     "who": 0,
+     "en": "How was your day? And you can't just say fine.",
+     "zh": "今天怎么样？可不能光说还行。",
+     "chunks": [
+      "how was your day"
+     ],
+     "start": 0.0,
+     "end": 2.58,
+     "s": [
+      0.0,
+      5.77
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Okay, the best part was lunch. I found a little place behind the office.",
+     "zh": "好吧，最开心的是午饭。我在公司后面发现一家小店。",
+     "chunks": [
+      "the best part was"
+     ],
+     "start": 3.43,
+     "end": 8.15,
+     "s": [
+      6.62,
+      16.77
+     ]
+    },
+    {
+     "who": 0,
+     "en": "What made it so good? The food or the company?",
+     "zh": "哪点让你这么开心？是菜好吃，还是一起吃饭的人有趣？",
+     "chunks": [
+      "the food or the company"
+     ],
+     "start": 9.0,
+     "end": 11.62,
+     "s": [
+      17.62,
+      23.48
+     ]
+    },
+    {
+     "who": 1,
+     "en": "The owner. I went in alone, and she sat down with me while I ate.",
+     "zh": "是老板。我一个人去的，她坐下来陪我吃。",
+     "chunks": [
+      "went in alone"
+     ],
+     "start": 12.47,
+     "end": 16.5,
+     "s": [
+      24.33,
+      33.07
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Now that sounds like a place I'd go back to. What did you have?",
+     "zh": "听着就是家值得再去的店。你吃的什么？",
+     "chunks": [
+      "what did you have"
+     ],
+     "start": 17.35,
+     "end": 20.81,
+     "s": [
+      33.92,
+      41.49
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Honestly? Just soup. But next time I'm taking you.",
+     "zh": "说实话？就喝了碗汤。不过下次我带你去。",
+     "chunks": [
+      "next time I'm taking you"
+     ],
+     "start": 21.66,
+     "end": 25.26,
+     "s": [
+      42.34,
+      50.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep72",
+   "series": 11,
+   "title": "朋友临时改计划",
+   "titleEn": "One Friend, Two Plans",
+   "level": "B1-B2",
+   "roles": [
+    "朋友",
+    "你"
+   ],
+   "audio": "audio/ep72.m4a",
+   "audioShadow": "audio/ep72_s.m4a",
+   "duration": 22.23,
+   "durationShadow": 44.0,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Are we still on for the long walk tomorrow?",
+     "zh": "明天走长线还算数吗？",
+     "chunks": [
+      "are we still on for"
+     ],
+     "start": 0.0,
+     "end": 2.33,
+     "s": [
+      0.0,
+      5.25
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I'm still up for seeing you, but my legs are sore from yesterday.",
+     "zh": "我还是想见你，不过昨天运动完腿酸。",
+     "chunks": [
+      "up for seeing you"
+     ],
+     "start": 3.18,
+     "end": 7.46,
+     "s": [
+      6.1,
+      15.37
+     ]
+    },
+    {
+     "who": 0,
+     "en": "We could skip the hill and just go around the lake.",
+     "zh": "那就绕开那座山，只沿湖走。",
+     "chunks": [
+      "go around the lake"
+     ],
+     "start": 8.31,
+     "end": 10.92,
+     "s": [
+      16.22,
+      22.03
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Actually, would you mind if we kept it even shorter?",
+     "zh": "其实，咱们能不能再走短一点？",
+     "chunks": [
+      "would you mind if we"
+     ],
+     "start": 11.77,
+     "end": 15.12,
+     "s": [
+      22.88,
+      30.23
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Coffee by the water and a walk to the bus stop?",
+     "zh": "那就在水边喝咖啡，然后散步到公交站？",
+     "chunks": [
+      "by the water"
+     ],
+     "start": 15.97,
+     "end": 18.63,
+     "s": [
+      31.08,
+      37.03
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Now that's a distance I can promise you.",
+     "zh": "这个距离我敢保证能走完。",
+     "chunks": [
+      "I can promise you"
+     ],
+     "start": 19.48,
+     "end": 22.23,
+     "s": [
+      37.88,
+      44.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep73",
+   "series": 11,
+   "title": "加入已经聊起来的一桌人",
+   "titleEn": "Joining a Conversation",
+   "level": "B1-B2",
+   "roles": [
+    "朋友",
+    "你"
+   ],
+   "audio": "audio/ep73.m4a",
+   "audioShadow": "audio/ep73_s.m4a",
+   "duration": 25.8,
+   "durationShadow": 51.3,
+   "lines": [
+    {
+     "who": 0,
+     "en": "Pull up a chair. We were just talking about bad first jobs.",
+     "zh": "搬把椅子过来。我们正聊各自第一份工作的糟糕经历。",
+     "chunks": [
+      "pull up a chair"
+     ],
+     "start": 0.0,
+     "end": 3.48,
+     "s": [
+      0.0,
+      7.61
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Mind if I join in? My first day at a bakery was a disaster.",
+     "zh": "我能也讲一个吗？我在面包店上班的第一天可惨了。",
+     "chunks": [
+      "mind if I join in"
+     ],
+     "start": 4.33,
+     "end": 8.87,
+     "s": [
+      8.46,
+      18.25
+     ]
+    },
+    {
+     "who": 0,
+     "en": "What happened? Please tell me it involved cake.",
+     "zh": "出什么事了？快告诉我跟蛋糕有关。",
+     "chunks": [
+      "what happened"
+     ],
+     "start": 9.72,
+     "end": 12.47,
+     "s": [
+      19.1,
+      25.23
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Bread, actually. I put the prices on the wrong shelves.",
+     "zh": "其实是面包。我把价签贴错了架子。",
+     "chunks": [
+      "the wrong shelves"
+     ],
+     "start": 13.32,
+     "end": 17.01,
+     "s": [
+      26.08,
+      34.12
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Let me guess. The expensive bread sold out first?",
+     "zh": "我猜猜，是贵的面包先卖光了？",
+     "chunks": [
+      "let me guess"
+     ],
+     "start": 17.86,
+     "end": 21.02,
+     "s": [
+      34.97,
+      41.92
+     ]
+    },
+    {
+     "who": 1,
+     "en": "In ten minutes. I've never seen people shop so fast.",
+     "zh": "十分钟就卖完了。我从没见人买东西这么快。",
+     "chunks": [
+      "I've never seen"
+     ],
+     "start": 21.87,
+     "end": 25.8,
+     "s": [
+      42.77,
+      51.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep74",
+   "series": 11,
+   "title": "借来的书洒上了咖啡",
+   "titleEn": "A Borrowed Book",
+   "level": "B1-B2",
+   "roles": [
+    "朋友",
+    "你"
+   ],
+   "audio": "audio/ep74.m4a",
+   "audioShadow": "audio/ep74_s.m4a",
+   "duration": 26.43,
+   "durationShadow": 52.19,
+   "lines": [
+    {
+     "who": 0,
+     "en": "How are you getting on with the book I lent you?",
+     "zh": "我借你的书看得怎么样了？",
+     "chunks": [
+      "the book I lent you"
+     ],
+     "start": 0.0,
+     "end": 2.3,
+     "s": [
+      0.0,
+      5.2
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I loved it. There's something I should tell you about the cover, though.",
+     "zh": "我挺喜欢的。不过封面有件事我得跟你说。",
+     "chunks": [
+      "there's something I should tell you"
+     ],
+     "start": 3.15,
+     "end": 7.02,
+     "s": [
+      6.05,
+      14.45
+     ]
+    },
+    {
+     "who": 0,
+     "en": "What happened to it?",
+     "zh": "怎么了？",
+     "chunks": [
+      "what happened to it"
+     ],
+     "start": 7.87,
+     "end": 9.04,
+     "s": [
+      15.3,
+      18.18
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Some coffee got on it. I wiped it off, but there's still a mark.",
+     "zh": "洒上了点咖啡。我擦过了，但还是留了印子。",
+     "chunks": [
+      "wiped it off"
+     ],
+     "start": 9.89,
+     "end": 14.03,
+     "s": [
+      19.03,
+      28.0
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Thanks for telling me. It's my travel copy. It's seen worse.",
+     "zh": "谢谢你跟我说。这本我出门常带，以前弄得比这更糟过。",
+     "chunks": [
+      "it's seen worse"
+     ],
+     "start": 14.88,
+     "end": 18.59,
+     "s": [
+      28.85,
+      36.94
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Are you sure? I'd be happy to get you a new one.",
+     "zh": "真没事吗？我愿意给你买本新的。",
+     "chunks": [
+      "I'd be happy to"
+     ],
+     "start": 19.44,
+     "end": 22.53,
+     "s": [
+      37.79,
+      44.61
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Tell you what. Buy me a coffee and we'll call it even.",
+     "zh": "这样吧，请我喝杯咖啡，咱俩就扯平了。",
+     "chunks": [
+      "we'll call it even"
+     ],
+     "start": 23.38,
+     "end": 26.43,
+     "s": [
+      45.46,
+      52.19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep75",
+   "series": 11,
+   "title": "朋友吐槽时先问一句",
+   "titleEn": "Listen or Help?",
+   "level": "B1-B2",
+   "roles": [
+    "朋友",
+    "你"
+   ],
+   "audio": "audio/ep75.m4a",
+   "audioShadow": "audio/ep75_s.m4a",
+   "duration": 25.65,
+   "durationShadow": 50.99,
+   "lines": [
+    {
+     "who": 0,
+     "en": "I spent an hour writing that email, and nobody even read it.",
+     "zh": "我花了一小时写那封邮件，结果根本没人看。",
+     "chunks": [
+      "nobody even read it"
+     ],
+     "start": 0.0,
+     "end": 3.69,
+     "s": [
+      0.0,
+      8.05
+     ]
+    },
+    {
+     "who": 1,
+     "en": "That sounds frustrating. Do you want ideas, or do you just want to vent?",
+     "zh": "听着真憋屈。你想一起想办法，还是只想吐吐槽？",
+     "chunks": [
+      "do you just want to vent"
+     ],
+     "start": 4.54,
+     "end": 9.19,
+     "s": [
+      8.9,
+      18.91
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Just vent, I think. Everyone asked me things I'd already explained.",
+     "zh": "应该就是想吐槽。他们问我的全是我已经解释过的事。",
+     "chunks": [
+      "I'd already explained"
+     ],
+     "start": 10.04,
+     "end": 13.99,
+     "s": [
+      19.76,
+      28.33
+     ]
+    },
+    {
+     "who": 1,
+     "en": "So you ended up answering the same questions twice?",
+     "zh": "也就是说，同样的问题你答了两遍？",
+     "chunks": [
+      "you ended up"
+     ],
+     "start": 14.84,
+     "end": 18.04,
+     "s": [
+      29.18,
+      36.22
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Pretty much. Thanks for letting me complain for a minute.",
+     "zh": "差不多。谢谢你听我抱怨这么久。",
+     "chunks": [
+      "thanks for letting me"
+     ],
+     "start": 18.89,
+     "end": 21.73,
+     "s": [
+      37.07,
+      43.37
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Anytime. Want to take a walk before we head back?",
+     "zh": "随时都行。我们回去前要不要散会儿步？",
+     "chunks": [
+      "before we head back"
+     ],
+     "start": 22.58,
+     "end": 25.65,
+     "s": [
+      44.22,
+      50.99
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep76",
+   "series": 11,
+   "title": "想赴约，也想少花点钱",
+   "titleEn": "An Invitation With a Budget",
+   "level": "B1-B2",
+   "roles": [
+    "朋友",
+    "你"
+   ],
+   "audio": "audio/ep76.m4a",
+   "audioShadow": "audio/ep76_s.m4a",
+   "duration": 26.8,
+   "durationShadow": 53.36,
+   "lines": [
+    {
+     "who": 0,
+     "en": "A few of us are going out for dinner Friday. Want to come?",
+     "zh": "我们几个人周五出去吃饭，一起来吗？",
+     "chunks": [
+      "want to come"
+     ],
+     "start": 0.0,
+     "end": 3.2,
+     "s": [
+      0.0,
+      7.04
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I'd love to see everyone. Where are you thinking of going?",
+     "zh": "我挺想见大家的。你们打算去哪儿？",
+     "chunks": [
+      "where are you thinking of going"
+     ],
+     "start": 4.05,
+     "end": 7.61,
+     "s": [
+      7.89,
+      15.67
+     ]
+    },
+    {
+     "who": 0,
+     "en": "That new place by the theater. It's a bit pricey, though.",
+     "zh": "剧院旁边新开的那家，不过有点贵。",
+     "chunks": [
+      "a bit pricey"
+     ],
+     "start": 8.46,
+     "end": 11.64,
+     "s": [
+      16.52,
+      23.52
+     ]
+    },
+    {
+     "who": 1,
+     "en": "I'm trying to spend less this month. Could I join you for dessert afterward?",
+     "zh": "我这个月想少花点钱。饭后吃甜点的时候我再来找你们，行吗？",
+     "chunks": [
+      "join you for dessert"
+     ],
+     "start": 12.49,
+     "end": 17.08,
+     "s": [
+      24.37,
+      34.25
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Of course. Or we could all grab noodles and save the fancy place for later.",
+     "zh": "当然。或者大家一起去吃面，那家贵的以后再去。",
+     "chunks": [
+      "save the fancy place for later"
+     ],
+     "start": 17.93,
+     "end": 22.34,
+     "s": [
+      35.1,
+      44.64
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Noodles sound great to me. See what the others think.",
+     "zh": "吃面我很愿意。问问其他人怎么想吧。",
+     "chunks": [
+      "see what the others think"
+     ],
+     "start": 23.19,
+     "end": 26.8,
+     "s": [
+      45.49,
+      53.36
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep77",
+   "series": 11,
+   "title": "玩笑让朋友不舒服了",
+   "titleEn": "When a Joke Falls Flat",
+   "level": "B1-B2",
+   "roles": [
+    "朋友",
+    "你"
+   ],
+   "audio": "audio/ep77.m4a",
+   "audioShadow": "audio/ep77_s.m4a",
+   "duration": 27.63,
+   "durationShadow": 55.06,
+   "lines": [
+    {
+     "who": 0,
+     "en": "You got quiet after my joke. Did I say something wrong?",
+     "zh": "我开完玩笑你就不说话了。我说错什么了吗？",
+     "chunks": [
+      "did I say something wrong"
+     ],
+     "start": 0.0,
+     "end": 3.31,
+     "s": [
+      0.0,
+      7.26
+     ]
+    },
+    {
+     "who": 1,
+     "en": "A little. I know you were kidding, but I'm still nervous about my driving.",
+     "zh": "有一点。我知道你在开玩笑，但我对自己开车还是没信心。",
+     "chunks": [
+      "I know you were kidding"
+     ],
+     "start": 4.16,
+     "end": 8.57,
+     "s": [
+      8.11,
+      17.64
+     ]
+    },
+    {
+     "who": 0,
+     "en": "I didn't realize that. I was trying to be funny, and it came out wrong.",
+     "zh": "我之前不知道。我本来想逗你笑，说出来却变了味。",
+     "chunks": [
+      "it came out wrong"
+     ],
+     "start": 9.42,
+     "end": 13.39,
+     "s": [
+      18.49,
+      27.11
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Thanks. I'd rather laugh about it once I'm a bit more confident.",
+     "zh": "谢谢。等我更有信心了，咱们再拿这事开玩笑吧。",
+     "chunks": [
+      "once I'm a bit more confident"
+     ],
+     "start": 14.24,
+     "end": 18.0,
+     "s": [
+      27.96,
+      36.13
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Fair enough. For the record, parking on that street is hard for me too.",
+     "zh": "明白。说实话，那条街我自己也觉得难停车。",
+     "chunks": [
+      "for the record"
+     ],
+     "start": 18.85,
+     "end": 22.88,
+     "s": [
+      36.98,
+      45.73
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Really? Next time you can talk me through it from the passenger seat.",
+     "zh": "真的？那下次你坐副驾驶，一步步指点我。",
+     "chunks": [
+      "talk me through it"
+     ],
+     "start": 23.73,
+     "end": 27.63,
+     "s": [
+      46.58,
+      55.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep78",
+   "series": 11,
+   "title": "用自己的话讲一个小变化",
+   "titleEn": "Finding Your Own Words",
+   "level": "B1-B2",
+   "roles": [
+    "朋友",
+    "你"
+   ],
+   "audio": "audio/ep78.m4a",
+   "audioShadow": "audio/ep78_s.m4a",
+   "duration": 29.34,
+   "durationShadow": 58.56,
+   "lines": [
+    {
+     "who": 0,
+     "en": "You've been going to that drawing class for a month. How's it going?",
+     "zh": "你上画画课一个月了，感觉怎么样？",
+     "chunks": [
+      "how's it going"
+     ],
+     "start": 0.0,
+     "end": 3.37,
+     "s": [
+      0.0,
+      7.39
+     ]
+    },
+    {
+     "who": 1,
+     "en": "At first I just copied the teacher. Now I actually notice things on my walk home.",
+     "zh": "刚开始我只会照着老师画。现在回家路上我会留意身边的东西。",
+     "chunks": [
+      "at first I just"
+     ],
+     "start": 4.22,
+     "end": 9.81,
+     "s": [
+      8.24,
+      20.18
+     ]
+    },
+    {
+     "who": 0,
+     "en": "Like what? Give me an example.",
+     "zh": "比如呢？举个例子。",
+     "chunks": [
+      "give me an example"
+     ],
+     "start": 10.66,
+     "end": 12.56,
+     "s": [
+      21.03,
+      25.4
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Yesterday the light hit a row of windows, and each one looked a different color.",
+     "zh": "昨天阳光照在一排窗户上，每扇窗看起来都不一样的颜色。",
+     "chunks": [
+      "a row of windows"
+     ],
+     "start": 13.41,
+     "end": 18.27,
+     "s": [
+      26.25,
+      36.7
+     ]
+    },
+    {
+     "who": 0,
+     "en": "I like that. Has the class changed anything besides your drawing?",
+     "zh": "我喜欢这个画面。除了画画，这门课还给你带来了什么变化？",
+     "chunks": [
+      "besides your drawing"
+     ],
+     "start": 19.12,
+     "end": 22.79,
+     "s": [
+      37.55,
+      45.55
+     ]
+    },
+    {
+     "who": 1,
+     "en": "Yeah. I used to rush home. Now I sometimes take the long way just to look around.",
+     "zh": "有。以前我急着赶回家。现在我有时故意绕远，就为了四处看看。",
+     "chunks": [
+      "take the long way"
+     ],
+     "start": 23.64,
+     "end": 29.34,
+     "s": [
+      46.4,
+      58.56
      ]
     }
    ]
